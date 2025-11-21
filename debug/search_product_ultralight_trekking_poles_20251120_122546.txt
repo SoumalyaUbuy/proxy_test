@@ -1,0 +1,984 @@
+Keyword: ultralight trekking poles
+Request URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoidWx0cmFsaWdodCB0cmVra2luZyBwb2xlcyIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJkV3gwY21Gc2FXZG9kSFJ5Wld0cmFXNW5jRzlzWlhNeWZEZ3pZakkzTURKbU5qbGpNV05rT0RJek0yVmlOak5tTURJMU5qQmhZVFl4TUdVeFl6YzRNVEk0WmpRd01EVXhPV1poTWpBM05EZzRNMkkzTldNME1XRjhaakE0WVRKak1USmlObVUwTURkaE1HUTJOVGcxWldaak1tVm1OelptWTJJellUbG1NekJtTlRNM09HSTROV0UxTWpka09UWXpOemMyT0dGa01EYzVPUT09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+Wait Time (ms): 0
+Response Time (ms): 2558
+Product Count: 32
+
+----- RAW RESPONSE BODY -----
+<input type="hidden" id="all_brands" value='W3sibmFtZSI6IkZveGVsbGkiLCJ2YWx1ZSI6IkZveGVsbGkifSx7Im5hbWUiOiJBT05JSklFIiwidmFsdWUiOiJBT05JSklFIn1d' />
+<input type="hidden" id="all_categories" value='W10=' />
+<input type="hidden" id="all_skus" value='W10=' />
+        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="2" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MPPSMG-foxelli-carbon-fiber-trekking-poles-lightweight-collapsible-hiking-poles-with-cork-grips-lever-locks-all-terrain-accessories" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68bf1fa998d01e393005a8d6-foxelli-carbon-fiber-trekking-poles.jpg"  alt="Foxelli Carbon Fiber Trekking Poles &ndash; Lightweight Collapsible Hiking Poles with Cork Grips, Lever Locks &amp;amp; All Terrain Accessories"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MPPSMG-foxelli-carbon-fiber-trekking-poles-lightweight-collapsible-hiking-poles-with-cork-grips-lever-locks-all-terrain-accessories" >
+                        <h2 class="product-title">Foxelli Carbon Fiber Trekking Poles – Lightweight Collapsible Hiking Poles with C ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">200+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 286
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="286"data-base-price="78.36" data-name="Foxelli Carbon Fiber Trekking Poles – Lightweight Collapsible Hiking Poles with Cork Grips, Lever Locks &amp; All Terrain Accessories" data-sku="B01IC7XZ68" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="3" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSTSO-cascade-mountain-tech-trekking-poles-aluminum-hiking-walking-sticks-with-adjustable-locks-expandable-to-54-set-of-2" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633cb04828368360852ebd93-cascade-mountain-tech-lightweight.jpg"  alt="Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSTSO-cascade-mountain-tech-trekking-poles-aluminum-hiking-walking-sticks-with-adjustable-locks-expandable-to-54-set-of-2" >
+                        <h2 class="product-title">Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">3K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit" data-sku="B01L2HYPNW" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="4" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/23V2B2XI-cascade-mountain-tech-trekking-poles-ultralight-2-piece-carbon-fiber-walking-or-hiking-sticks-with-q" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633ac3b6ed819d110723a747-cascade-mountain-tech-trekking-poles.jpg"  alt="Cascade Mountain Tech Trekking Poles - Carbon Fiber Walking or Hiking Sticks with Quick Adjustable Locks"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/23V2B2XI-cascade-mountain-tech-trekking-poles-ultralight-2-piece-carbon-fiber-walking-or-hiking-sticks-with-q" >
+                        <h2 class="product-title">Cascade Mountain Tech Trekking Poles - Carbon Fiber Walking or Hiking Sticks with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">100+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 308
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="308"data-base-price="84.38" data-name="Cascade Mountain Tech Trekking Poles - Carbon Fiber Walking or Hiking Sticks with Quick Adjustable Locks" data-sku="B086R8FM6Q" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="5" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSURI-hiker-hunger-100-carbon-fiber-trekking-poles-ultralight-collapsible-with-quick-flip-locks-cork-grips-tungsten-tips-set-of-2-poles-all-terrain-accessor" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66b124e1525b80713975ce05-100-carbon-fiber-trekking-poles-by-usa.jpg"  alt="100% Carbon Fiber Trekking Poles by USA Brand - Ultra Strong Lightweight Collapsible Hiking Poles with Cork and EVA Foam Grips &amp;amp; Quick Adjustable Flip Locks"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSURI-hiker-hunger-100-carbon-fiber-trekking-poles-ultralight-collapsible-with-quick-flip-locks-cork-grips-tungsten-tips-set-of-2-poles-all-terrain-accessor" >
+                        <h2 class="product-title">100% Carbon Fiber Trekking Poles by USA Brand - Ultra Strong Lightweight ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">600+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 353
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="353"data-base-price="96.71" data-name="100% Carbon Fiber Trekking Poles by USA Brand - Ultra Strong Lightweight Collapsible Hiking Poles with Cork and EVA Foam Grips &amp; Quick Adjustable Flip Locks" data-sku="B01C60REBO" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="6" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="14" class="badge best-seller">14% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MBPBD66B6-premium-foldable-hiking-poles-by-usa-brand-adjustable-lightweight-trekking-poles-made-of-aircraft-aluminum-metal-flip-locks-comfortable-real" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67ad72afe8ab990287305cb8-premium-foldable-hiking-poles-by-usa.jpg"  alt="Premium Foldable Hiking Poles by USA Brand - Adjustable, Lightweight Trekking Poles Made of Aircraft Aluminum, Metal Flip Locks &amp;amp; Comfortable Real Cork and EVA Foam Grips"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MBPBD66B6-premium-foldable-hiking-poles-by-usa-brand-adjustable-lightweight-trekking-poles-made-of-aircraft-aluminum-metal-flip-locks-comfortable-real" >
+                        <h2 class="product-title">Premium Foldable Hiking Poles by USA Brand - Adjustable, Lightweight Trekking Poles ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">500+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197                                    <del class="product-old-price">
+                                        228                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="Premium Foldable Hiking Poles by USA Brand - Adjustable, Lightweight Trekking Poles Made of Aircraft Aluminum, Metal Flip Locks &amp; Comfortable Real Cork and EVA Foam Grips" data-sku="B0D853FKND" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="7" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="24" class="badge best-seller">24% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/48GCV8-trekology-trek-z-cork-grip-trekking-poles-lightweight-folding-hiking-poles-adjustable-height-compact-travel-design-aircraft-grade-aluminum" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6451fdac75e8743f6016c87f-ubuy-online-shopping.jpg"  alt="TREKOLOGY Trek-Z Cork Grip Trekking Poles &ndash; Lightweight Folding Hiking Poles, Adjustable Height, Compact Travel Design, Aircraft-Grade Aluminum Walking Sticks for Men &amp;amp; Women"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/48GCV8-trekology-trek-z-cork-grip-trekking-poles-lightweight-folding-hiking-poles-adjustable-height-compact-travel-design-aircraft-grade-aluminum" >
+                        <h2 class="product-title">TREKOLOGY Trek-Z Cork Grip Trekking Poles – Lightweight Folding Hiking Poles, A ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.5</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 90%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">800+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 201                                    <del class="product-old-price">
+                                        264                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="201"data-base-price="55.07" data-name="TREKOLOGY Trek-Z Cork Grip Trekking Poles – Lightweight Folding Hiking Poles, Adjustable Height, Compact Travel Design, Aircraft-Grade Aluminum Walking Sticks for Men &amp; Women" data-sku="B07X6MXH51" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="8" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/EZ0KATK-trekology-trek-z-trekking-hiking-poles-2pc-pack-collapsible-folding-walking-sticks-strong-lightweight-aluminum-7075-adjustable-quick-flip-lock-foldabl" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/691ebb71fd4a54a04d0d40d3-trekology-trek-z-collapsible-hiking.jpg"  alt="Trekology Trek-Z Collapsible Hiking &amp;amp; Trekking Poles - Balance Support for Seniors, Women, and Men, 2pc Per Set"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/EZ0KATK-trekology-trek-z-trekking-hiking-poles-2pc-pack-collapsible-folding-walking-sticks-strong-lightweight-aluminum-7075-adjustable-quick-flip-lock-foldabl" >
+                        <h2 class="product-title">Trekology Trek-Z Collapsible Hiking &amp; Trekking Poles - Balance Support for ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">800+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 228
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="228"data-base-price="62.47" data-name="Trekology Trek-Z Collapsible Hiking &amp; Trekking Poles - Balance Support for Seniors, Women, and Men, 2pc Per Set" data-sku="B07Q6BZQZC" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="9" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="6" class="badge best-seller">6% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSUJU-foxelli-aluminum-trekking-poles-collapsible-lightweight-aluminum-7075-hiking-poles-walking-running-sticks-with-natural-cork-grips-quick-locks-4-season" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66ce85968f0f685b2713e473-foxelli-trekking-poles.jpg"  alt="Foxelli Trekking Poles &ndash; Lightweight Collapsible Aircraft Grade Aluminum Hiking Poles with Cork Grips Quick Locks &amp;amp; All-Terrain Accessories &ndash; Pair of 2"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2XYSUJU-foxelli-aluminum-trekking-poles-collapsible-lightweight-aluminum-7075-hiking-poles-walking-running-sticks-with-natural-cork-grips-quick-locks-4-season" >
+                        <h2 class="product-title">Foxelli Trekking Poles – Lightweight Collapsible Aircraft Grade Aluminum Hiking P ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.8</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 96%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">300+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197                                    <del class="product-old-price">
+                                        210                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="Foxelli Trekking Poles – Lightweight Collapsible Aircraft Grade Aluminum Hiking Poles with Cork Grips Quick Locks &amp; All-Terrain Accessories – Pair of 2" data-sku="B07PQMP35G" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+        <div class="store_promotion_banner_hr" testing = "postion_data"><a href='https://www.ubuy.qa/en/shop-import-products-from-japan' target='_blank'><img alt='Japan promotions' src='https://d2ati23fc66y9j.cloudfront.net/listing-page/store-promotions/japan/japan-strip.jpg.webp' class='img-fluid bnpl-list-vr' height='90' width='970'></a></div>        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="10" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QW0PUNPKS-kinggear-tpc-3k-100-carbon-fiber-trekking-poles-for-hiking-ultralight-collapsible-hiking-poles-with-cork-eva-foam-grips-adjustable-metal" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68d58020117b6c85d608c858-kinggear-tpc-3k-100-carbon-fiber.jpg"  alt="KINGGEAR TPC-3K 100% Carbon Fiber Trekking Poles for Hiking - Ultralight Collapsible Hiking Poles with Cork &amp;amp; EVA Foam Grips, Adjustable Metal Flip Locks, Tungsten Tips - Ideal Hiking"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QW0PUNPKS-kinggear-tpc-3k-100-carbon-fiber-trekking-poles-for-hiking-ultralight-collapsible-hiking-poles-with-cork-eva-foam-grips-adjustable-metal" >
+                        <h2 class="product-title">KINGGEAR TPC-3K 100% Carbon Fiber Trekking Poles for Hiking - Ultralight ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.8</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 96%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 286
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="286"data-base-price="78.36" data-name="KINGGEAR TPC-3K 100% Carbon Fiber Trekking Poles for Hiking - Ultralight Collapsible Hiking Poles with Cork &amp; EVA Foam Grips, Adjustable Metal Flip Locks, Tungsten Tips - Ideal Hiking" data-sku="B0FLDQV5K9" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="11" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BSO33Y0-trekology-trek-z-trekking-hiking-poles-2pc-pack-collapsible-folding-walking-sticks-strong-lightweight-aluminum-7075-adjustable-quick-flip-lock-foldabl" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6915df9d5580992c720cf379-trekology-trek-z-collapsible-hiking.jpg"  alt="Trekology Trek-Z Collapsible Hiking &amp;amp; Trekking Poles - Balance Support for Seniors, Women, and Men, 2pc Per Set"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BSO33Y0-trekology-trek-z-trekking-hiking-poles-2pc-pack-collapsible-folding-walking-sticks-strong-lightweight-aluminum-7075-adjustable-quick-flip-lock-foldabl" >
+                        <h2 class="product-title">Trekology Trek-Z Collapsible Hiking &amp; Trekking Poles - Balance Support for ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">600+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 228
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="228"data-base-price="62.47" data-name="Trekology Trek-Z Collapsible Hiking &amp; Trekking Poles - Balance Support for Seniors, Women, and Men, 2pc Per Set" data-sku="B07Q33RFHN" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="12" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="18" class="badge best-seller">18% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/SYP2EAE-trailbuddy-trekking-poles-lightweight-collapsible-hiking-poles-for-snowshoe-backpacking-gear-pair-of-2-walking-sticks-for-hiking-7075-aluminum" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633c2c247b17c143004838f0-trailbuddy-trekking-poles-lightweight.jpg"  alt="TrailBuddy Trekking Poles &ndash; Lightweight 7075 Aluminum Hiking Poles for Women, Men &amp;amp; Seniors &ndash; Collapsible Walking Sticks for Travel, Trails &amp;amp; Balance"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/SYP2EAE-trailbuddy-trekking-poles-lightweight-collapsible-hiking-poles-for-snowshoe-backpacking-gear-pair-of-2-walking-sticks-for-hiking-7075-aluminum" >
+                        <h2 class="product-title">TrailBuddy Trekking Poles – Lightweight 7075 Aluminum Hiking Poles for Women, Men & ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">500+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 219                                    <del class="product-old-price">
+                                        268                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="219"data-base-price="60" data-name="TrailBuddy Trekking Poles – Lightweight 7075 Aluminum Hiking Poles for Women, Men &amp; Seniors – Collapsible Walking Sticks for Travel, Trails &amp; Balance" data-sku="B01N69RARX" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="13" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="18" class="badge best-seller">18% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FDMXS2I-trailbuddy-trekking-poles-lightweight-7075-aluminum-hiking-poles-for-women-men-seniors-collapsible-walking-sticks-for-travel-trails-balance" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633e7587b9db2d7dbe465b2a-trailbuddy-trekking-poles-lightweight.jpg"  alt="TrailBuddy Trekking Poles &ndash; Lightweight 7075 Aluminum Hiking Poles for Women, Men &amp;amp; Seniors &ndash; Collapsible Walking Sticks for Travel, Trails &amp;amp; Balance"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FDMXS2I-trailbuddy-trekking-poles-lightweight-7075-aluminum-hiking-poles-for-women-men-seniors-collapsible-walking-sticks-for-travel-trails-balance" >
+                        <h2 class="product-title">TrailBuddy Trekking Poles – Lightweight 7075 Aluminum Hiking Poles for Women, Men & ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 219                                    <del class="product-old-price">
+                                        268                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="219"data-base-price="60" data-name="TrailBuddy Trekking Poles – Lightweight 7075 Aluminum Hiking Poles for Women, Men &amp; Seniors – Collapsible Walking Sticks for Travel, Trails &amp; Balance" data-sku="B01N46UYTL" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="14" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="18" class="badge best-seller">18% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BT1LD26C8-black-diamond-distance-carbon-z-foldable-poles" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68abb1aa9bc5c817740e8764-black-diamond-distance-carbon-z-trekking.jpg"  alt="BLACK DIAMOND Distance Carbon Z Trekking Poles (Pair) | Ultralight Carbon Fiber | Z-Pole Folding Design | Lightweight Poles for Running &amp;amp; Hiking"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BT1LD26C8-black-diamond-distance-carbon-z-foldable-poles" >
+                        <h2 class="product-title">BLACK DIAMOND Distance Carbon Z Trekking Poles (Pair) | Ultralight Carbon Fiber | ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">50+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 708                                    <del class="product-old-price">
+                                        865                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="708"data-base-price="193.97" data-name="BLACK DIAMOND Distance Carbon Z Trekking Poles (Pair) | Ultralight Carbon Fiber | Z-Pole Folding Design | Lightweight Poles for Running &amp; Hiking" data-sku="B09N7VG495" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="15" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="16" class="badge best-seller">16% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1BP690SQ-a-alafen-aluminum-collapsible-ultralight-travel-trekking-hiking-pole-for-men-and-women" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/642eb441431689469a5d7cf3-ubuy-online-shopping.jpg"  alt="Aluminum Collapsible Ultralight Travel Trekking Hiking Pole for Men and Women (Fits 5&amp;#x27;3&amp;quot; - 6&amp;#x27;2&amp;quot;)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1BP690SQ-a-alafen-aluminum-collapsible-ultralight-travel-trekking-hiking-pole-for-men-and-women" >
+                        <h2 class="product-title">Aluminum Collapsible Ultralight Travel Trekking Hiking Pole for Men and Women (Fits ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 117                                    <del class="product-old-price">
+                                        139                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="117"data-base-price="32.05" data-name="Aluminum Collapsible Ultralight Travel Trekking Hiking Pole for Men and Women (Fits 5&#x27;3&quot; - 6&#x27;2&quot;)" data-sku="B07Q7XF3BT" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="16" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/5A5F684R2-fizan-compact-3-trekking-poles-5-6-oz-ultralight-backpacking-thru-hiking-poles-adjustable-collapsible-customized-fit-eva-grips-aluminum" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66bec4063daa1210546fc22a-fizan-compact-3-trekking-poles-5-6-oz.jpg"  alt="Fizan Compact 3 Trekking Poles &ndash; 5.6 oz Ultralight, Backpacking, Thru Hiking Poles, Adjustable, Collapsible, Customized Fit, EVA Grips, Aluminum Walking Sticks (Compact 3)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/5A5F684R2-fizan-compact-3-trekking-poles-5-6-oz-ultralight-backpacking-thru-hiking-poles-adjustable-collapsible-customized-fit-eva-grips-aluminum" >
+                        <h2 class="product-title">Fizan Compact 3 Trekking Poles – 5.6 oz Ultralight, Backpacking, Thru Hiking Poles, A ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">50+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 346
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="346"data-base-price="94.79" data-name="Fizan Compact 3 Trekking Poles – 5.6 oz Ultralight, Backpacking, Thru Hiking Poles, Adjustable, Collapsible, Customized Fit, EVA Grips, Aluminum Walking Sticks (Compact 3)" data-sku="B06X6GLMFM" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="17" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="23" class="badge best-seller">23% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R1N6C48HC-trailbuddy-foldable-trekking-poles-ultralight-7075-aluminum-eva-cork-grip-collapsible-hiking-poles-lightweight-adjustable-walking" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/69109f62fb5a53e731008bae-trailbuddy-foldable-trekking-poles.jpg"  alt="TrailBuddy Foldable Trekking Poles &ndash; Ultralight 7075 Aluminum, EVA &amp;amp; Cork Grip Collapsible Hiking Poles &ndash; Lightweight Adjustable Walking Sticks for Men, Women, Seniors &amp;amp; Travel"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R1N6C48HC-trailbuddy-foldable-trekking-poles-ultralight-7075-aluminum-eva-cork-grip-collapsible-hiking-poles-lightweight-adjustable-walking" >
+                        <h2 class="product-title">TrailBuddy Foldable Trekking Poles – Ultralight 7075 Aluminum, EVA &amp; Cork Grip C ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">100+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 219                                    <del class="product-old-price">
+                                        286                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="219"data-base-price="60" data-name="TrailBuddy Foldable Trekking Poles – Ultralight 7075 Aluminum, EVA &amp; Cork Grip Collapsible Hiking Poles – Lightweight Adjustable Walking Sticks for Men, Women, Seniors &amp; Travel" data-sku="B0F1CZ765N" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+        
+<script type="text/javascript">
+    var showing_str = '';
+
+    if (showing_str != '') {
+        jQuery(".category-search h1").removeClass('d-none');
+        jQuery(".page-title.usstore").addClass('has-instead');
+        jQuery(".category-search h1 span").html('Results for - ' + showing_str);
+        /*jQuery("title").html('');
+         jQuery("li.breadcrumb-item.active").html('');*/
+        jQuery("#search-instead").removeClass("d-none");
+        jQuery("#search-instead").parent().addClass("search-inseted-show");
+        jQuery("#a-search-instead").html('ultralight trekking poles');
+        jQuery("#a-search-instead").attr("href", 'https://www.ubuy.qa/en/search?ref_p=ser_tp&q=ultralight trekking poles&dc=1');
+    }
+</script>
+    <script type="text/javascript">
+        if (typeof search_items_id_call !== "undefined") {
+            search_items_id_call('["MPPSMG","2XYSTSO","23V2B2XI","2XYSURI","MBPBD66B6","48GCV8","EZ0KATK","2XYSUJU","QW0PUNPKS","BSO33Y0","SYP2EAE","FDMXS2I","BT1LD26C8","1BP690SQ","5A5F684R2","R1N6C48HC"]');
+        }
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery('.product-list-video').each(function() {
+                var video = jQuery(this);
+                video.prop('muted', true);
+                video.get(0).play().catch(function(error) {
+                    console.error('Autoplay failed for one of the videos:', error);
+                });
+            });
+        });
+    </script>
+<script>var productListPagination="<a id=\"faq-search-mobile-link\" class=\"faq-search-mobile-link\" href=\"javascript:void(0);\"><i class=\"far fa-question-circle\"><\/i>General Questions<\/a>\n    <div class=\"store-filter clearfix w-100\">\n        <nav aria-label=\"Page navigation example\">\n\n            <ul class=\"pagination justify-content-center mt-4 mb-4\">\n                                    <li class=\"active page-item\" title=\"1\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"1\" data-toggle='' data-pageno=\"1\">1<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"2\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"2\" data-toggle='page-usstore' data-pageno=\"2\">2<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"3\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"3\" data-toggle='page-usstore' data-pageno=\"3\">3<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"4\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"4\" data-toggle='page-usstore' data-pageno=\"4\">4<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"5\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"5\" data-toggle='page-usstore' data-pageno=\"5\">5<\/a>\n                    <\/li>\n                                        <li title=\"Next\" class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"Next Page\" data-toggle=\"page-usstore\" data-pageno=\"2\"><em class=\"fa fa-angle-right\"><\/em><\/a>\n                    <\/li>\n                            <\/ul>\n        <\/nav>\n    <\/div>\n    <script>\n    var total_products = '508';\n    var pagination_total_page = '20';\n    pagination_total_page = parseInt(pagination_total_page);\n    if (pagination_total_page > 0) {\n        var pagination_current_page = '1';\n        var pagination_item_start = 48 * (pagination_current_page - 1) + 1;\n        var pagination_item_end = 48 * (pagination_current_page);\n        \/\/pagination_total_page = pagination_total_page * 48;\n        jQuery(\"#catgory-pagination-text\").removeClass(\"d-none\");\n        var pagination_text = '<a href=\"javascript:void(0)\"><span>' + pagination_item_start + '-' + pagination_item_end + '<\/span> of <span>' + total_products + ' Products<\/span><\/a>';\n        jQuery(\"#catgory-pagination-text\").html(pagination_text);\n    } else {\n        jQuery(\"#catgory-pagination-text\").addClass(\"d-none\");\n    }\n\n    var faqlink = jQuery(\".faq-search-mobile-link\");\n    var faqaccordian = jQuery(\"#search-faq-accordion\");\n    if (faqlink.length > 0) {\n        faqlink.click(function () {\n            jQuery(\".search-filter-accordion-container\").addClass(\"mobile-layout\");\n            jQuery(\".faq-overlay\").fadeIn();\n            jQuery(\".search-filter-accordion-container.mobile-layout\").fadeIn();\n            jQuery(\"body\").addClass(\"noscroll\");\n        });\n    }\n    if (faqaccordian.length <= 0) {\n        jQuery(\"#faq-search-mobile-link\").hide();\n    }\n<\/script>"</script>

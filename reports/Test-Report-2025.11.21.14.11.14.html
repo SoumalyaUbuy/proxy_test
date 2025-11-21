@@ -1,0 +1,730 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Ubuy Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Search Product API Testing</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Nov 21, 2025 02:11:14 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">Regression</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag="Regression"
+          device="">
+          <div class="test-detail">
+            <p class="name">test_search_and_detail_performance_15_keywords</p>
+            <p class="text-sm">
+              <span>2:12:16 pm</span> / <span>00:00:00:255</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">test_search_and_detail_performance_15_keywords</h5>
+<span class='badge badge-success'>11.21.2025 2:12:16 pm</span>
+<span class='badge badge-danger'>11.21.2025 2:12:16 pm</span>
+<span class='badge badge-default'>00:00:00:255</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span></div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='/home/u-93/IdeaProjects/ubuy_proxy/screenshots/test_search_and_detail_performance_15_keywords_20251121141216.png' src="/home/u-93/IdeaProjects/ubuy_proxy/screenshots/test_search_and_detail_performance_15_keywords_20251121141216.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Test FAILED: test_search_and_detail_performance_15_keywords
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Reason: java.lang.AssertionError: One or more iterations reported issues:
+ - OOS threshold breached: OOS Summary: 3 out of 3 products are OOS (100.00%)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Starting aggregated search/detail performance test
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          ----- Iteration 1 / 3 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Keyword: true wireless stereo earbuds
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=true+wireless+stereo+earbuds
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoidHJ1ZSB3aXJlbGVzcyBzdGVyZW8gZWFyYnVkcyIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJkSEoxWlhkcGNtVnNaWE56YzNSbGNtVnZaV0Z5WW5Wa2N6SjhNV1UxWldKbVl6RmtNVGN6TTJGa01URTNZV00xWkRJMVpEUmhPV1k0TXpBM01ETTFaV0UwTlRneE1tWTBNek5sTVdSaE9USXlORGN4T1RneVl6QTJZbnd3TWpVMFpqUmtZemczTURjeU5XRTFNRE00TWpWaFlXRTVZekZsWXpZMU1qZGhOMll5WW1ObU56RXhNVGRpTVRkaFpqRXpaR1V3TUdVME9ETTJOVE5qIiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Response Time: 962ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product Count: 44
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Debug File: /home/u-93/IdeaProjects/ubuy_proxy/debug/search_product_true_wireless_stereo_earbuds_20251121_141121.txt
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Search screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/search_true_wireless_stereo_earbuds_1_20251121141121.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Selected product URL: https://www.ubuy.qa/en/product/3VYDHB6RA-jlab-go-air-pop-true-wireless-bluetooth-earbuds-charging-case-rose-dual-connect-ipx4-sweat-resistance-bluetooth-5-1-connection-3-eq-sound
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUFVQUDMySUQ4LWpsYWItZ28tYWlyLXBvcC10cnVlLXdpcmVsZXNzLWJsdWV0b290aC1lYXJidWRzLWNoYXJnaW5nLWNhc2UtYmxhY2stZHVhbC1jb25uZWN0LWlweDQtc3dlYXQtcmVzaXN0YW5jZS1ibHVldG9vdGgtNS1jb25uZWN0aW9uLTMtZXEtc291bmQiLCJpZCI6IjNWWURIQjZSQSIsInNrdSI6IkIwOUhONDZQWEwiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjA5SE40NlBYTCIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiI3MzA1MDYxMyIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0L1BVUFAzMklEOC1qbGFiLWdvLWFpci1wb3AtdHJ1ZS13aXJlbGVzcy1ibHVldG9vdGgtZWFyYnVkcy1jaGFyZ2luZy1jYXNlLWJsYWNrLWR1YWwtY29ubmVjdC1pcHg0LXN3ZWF0LXJlc2lzdGFuY2UtYmx1ZXRvb3RoLTUtY29ubmVjdGlvbi0zLWVxLXNvdW5kIiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiMGJkM2IwZWY2ZjFiOTFiMzc0ZWUwNTY2YWY1ZWYxYTVkZXRhaWwiLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Response Time: 4363ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Detail screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/detail_true_wireless_stereo_earbuds_1_20251121141127.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product marked as OOS for URL: https://www.ubuy.qa/en/product/3VYDHB6RA-jlab-go-air-pop-true-wireless-bluetooth-earbuds-charging-case-rose-dual-connect-ipx4-sweat-resistance-bluetooth-5-1-connection-3-eq-sound
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          OOS screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/OOS_true_wireless_stereo_earbuds_1_20251121141138.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          ----- Iteration 2 / 3 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Keyword: wireless bluetooth headphones
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=wireless+bluetooth+headphones
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoid2lyZWxlc3MgYmx1ZXRvb3RoIGhlYWRwaG9uZXMiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiZDJseVpXeGxjM05pYkhWbGRHOXZkR2hvWldGa2NHaHZibVZ6TW53eFpUVmxZbVpqTVdReE56TXpZV1F4TVRkaFl6VmtNalZrTkdFNVpqZ3pNRGN3TXpWbFlUUTFPREV5WmpRek0yVXhaR0U1TWpJME56RTVPREpqTURaaWZEY3lNemt6WVRsak5EYzBOVGcyTkdFd1l6azRaV1ExTVRWalpqSTNOamMwWlRBek1ETmhOMlZsWTJFeU56azJPREUxTTJVd1pUUTFOV015WVRka05EWT0iLCJjdXJyZW50X3VybCI6IiIsInJlZiI6IiIsImNhdF9uYW1lIjoiIiwiZGVidWdfc2VhcmNoIjp0cnVlfQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Response Time: 3000ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product Count: 32
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Debug File: /home/u-93/IdeaProjects/ubuy_proxy/debug/search_product_wireless_bluetooth_headphones_20251121_141142.txt
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Search screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/search_wireless_bluetooth_headphones_2_20251121141142.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Selected product URL: https://www.ubuy.qa/en/product/T2S903SDW-wireless-earbuds-sports-bluetooth-headphones-80hrs-playtime-ear-buds-with-led-power-display-noise-canceling-headset-ipx7-waterproof-earphones-for
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvVDJTOTAzU0RXLXdpcmVsZXNzLWVhcmJ1ZHMtc3BvcnRzLWJsdWV0b290aC1oZWFkcGhvbmVzLTgwaHJzLXBsYXl0aW1lLWVhci1idWRzLXdpdGgtbGVkLXBvd2VyLWRpc3BsYXktbm9pc2UtY2FuY2VsaW5nLWhlYWRzZXQtaXB4Ny13YXRlcnByb29mLWVhcnBob25lcy1mb3IiLCJpZCI6IlQyUzkwM1NEVyIsInNrdSI6IkIwRlozS1pOS1AiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBGWjNLWk5LUCIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiIxODU1NzIzNDUiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9UMlM5MDNTRFctd2lyZWxlc3MtZWFyYnVkcy1zcG9ydHMtYmx1ZXRvb3RoLWhlYWRwaG9uZXMtODBocnMtcGxheXRpbWUtZWFyLWJ1ZHMtd2l0aC1sZWQtcG93ZXItZGlzcGxheS1ub2lzZS1jYW5jZWxpbmctaGVhZHNldC1pcHg3LXdhdGVycHJvb2YtZWFycGhvbmVzLWZvciIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6IjBiZDNiMGVmNmYxYjkxYjM3NGVlMDU2NmFmNWVmMWE1ZGV0YWlsIiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Response Time: 1913ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Detail screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/detail_wireless_bluetooth_headphones_2_20251121141145.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product marked as OOS for URL: https://www.ubuy.qa/en/product/T2S903SDW-wireless-earbuds-sports-bluetooth-headphones-80hrs-playtime-ear-buds-with-led-power-display-noise-canceling-headset-ipx7-waterproof-earphones-for
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          OOS screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/OOS_wireless_bluetooth_headphones_2_20251121141156.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          ----- Iteration 3 / 3 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Keyword: wireless bluetooth headphones
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=wireless+bluetooth+headphones
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoid2lyZWxlc3MgYmx1ZXRvb3RoIGhlYWRwaG9uZXMiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiZDJseVpXeGxjM05pYkhWbGRHOXZkR2hvWldGa2NHaHZibVZ6TW53eFpUVmxZbVpqTVdReE56TXpZV1F4TVRkaFl6VmtNalZrTkdFNVpqZ3pNRGN3TXpWbFlUUTFPREV5WmpRek0yVXhaR0U1TWpJME56RTVPREpqTURaaWZEY3lNemt6WVRsak5EYzBOVGcyTkdFd1l6azRaV1ExTVRWalpqSTNOamMwWlRBek1ETmhOMlZsWTJFeU56azJPREUxTTJVd1pUUTFOV015WVRka05EWT0iLCJjdXJyZW50X3VybCI6IiIsInJlZiI6IiIsImNhdF9uYW1lIjoiIiwiZGVidWdfc2VhcmNoIjp0cnVlfQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          search_product Response Time: 71ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product Count: 32
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Debug File: /home/u-93/IdeaProjects/ubuy_proxy/debug/search_product_wireless_bluetooth_headphones_20251121_141157.txt
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Search screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/search_wireless_bluetooth_headphones_3_20251121141157.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Selected product URL: https://www.ubuy.qa/en/product/JH7CDNDS8-soundcore-p30i-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvSk5OMTBVNjJLLXNvdW5kY29yZS1wMzBpLWJ5LWFua2VyLW5vaXNlLWNhbmNlbGxpbmctZWFyYnVkcy1zdHJvbmctYW5kLXNtYXJ0LW5vaXNlLWNhbmNlbGxpbmctcG93ZXJmdWwtYmFzcy00NWgtcGxheXRpbWUtMi1pbi0xLWNhc2UtYW5kLXBob25lLXN0YW5kLWlwNTQiLCJpZCI6IkpIN0NETkRTOCIsInNrdSI6IkIwQ1JUUjNQTUYiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBDUlRSM1BNRiIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiI4NDkxOTY1NCIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0L0pOTjEwVTYySy1zb3VuZGNvcmUtcDMwaS1ieS1hbmtlci1ub2lzZS1jYW5jZWxsaW5nLWVhcmJ1ZHMtc3Ryb25nLWFuZC1zbWFydC1ub2lzZS1jYW5jZWxsaW5nLXBvd2VyZnVsLWJhc3MtNDVoLXBsYXl0aW1lLTItaW4tMS1jYXNlLWFuZC1waG9uZS1zdGFuZC1pcDU0IiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiMGJkM2IwZWY2ZjFiOTFiMzc0ZWUwNTY2YWY1ZWYxYTVkZXRhaWwiLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Wait Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          detail_product Response Time: 0ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Detail screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/detail_wireless_bluetooth_headphones_3_20251121141205.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          Product marked as OOS for URL: https://www.ubuy.qa/en/product/JH7CDNDS8-soundcore-p30i-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          OOS screenshot: /home/u-93/IdeaProjects/ubuy_proxy/screenshots/OOS_wireless_bluetooth_headphones_3_20251121141216.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          SEARCH RESPONSE TIMES -> Min: 71ms | Max: 3000ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          DETAIL RESPONSE TIMES -> Min: 0ms | Max: 4363ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:12:16 pm</td>
+        <td>
+          OOS Summary: 3 out of 3 products are OOS (100.00%)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">Regression</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Regression</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>14:12:16 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>test_search_and_detail_performance_15_keywords</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Nov 21, 2025 02:11:14 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Nov 21, 2025 02:12:16 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>0</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'>
+<b>0</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='100%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div>
+<small data-tooltip='3%'><b>2</b> events failed,
+<b data-tooltip='%'>52</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"test_search_and_detail_performance_15_keywords":0.255
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>Regression</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Application</td>
+<td>Ubuy</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>u-93</td>
+</tr>
+<tr>
+<td>Operating System</td>
+<td>linux</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>chrome</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 0,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 0,
+failEvents: 2,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 52
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

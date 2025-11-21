@@ -1,0 +1,1392 @@
+Keyword: true wireless stereo earbuds
+Request URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoidHJ1ZSB3aXJlbGVzcyBzdGVyZW8gZWFyYnVkcyIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJkSEoxWlhkcGNtVnNaWE56YzNSbGNtVnZaV0Z5WW5Wa2N6SjhNV1UxWldKbVl6RmtNVGN6TTJGa01URTNZV00xWkRJMVpEUmhPV1k0TXpBM01ETTFaV0UwTlRneE1tWTBNek5sTVdSaE9USXlORGN4T1RneVl6QTJZbnd3TWpVMFpqUmtZemczTURjeU5XRTFNRE00TWpWaFlXRTVZekZsWXpZMU1qZGhOMll5WW1ObU56RXhNVGRpTVRkaFpqRXpaR1V3TUdVME9ETTJOVE5qIiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+Wait Time (ms): 0
+Response Time (ms): 962
+Product Count: 44
+
+----- RAW RESPONSE BODY -----
+<input type="hidden" id="all_brands" value='W3sibmFtZSI6IlNvbnkiLCJ2YWx1ZSI6IlNvbnkifSx7Im5hbWUiOiJKQkwiLCJ2YWx1ZSI6IkpCTCJ9LHsibmFtZSI6IlNvdW5kY29yZSIsInZhbHVlIjoiU291bmRjb3JlIn0seyJuYW1lIjoiU2t1bGxjYW5keSIsInZhbHVlIjoiU2t1bGxjYW5keSJ9LHsibmFtZSI6IlNhbXN1bmciLCJ2YWx1ZSI6IlNhbXN1bmcifSx7Im5hbWUiOiJMb2dpdGVjaCIsInZhbHVlIjoiTG9naXRlY2gifV0=' />
+<input type="hidden" id="all_categories" value='W10=' />
+<input type="hidden" id="all_skus" value='W10=' />
+        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="2" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R2LW76H5E-wireless-earbuds-bluetooth-5-4-in-ear-headphones-with-noise-cancelling-mic-48h-playtime-hifi-stereo-bluetooth-earphones-ipx8-waterproof-touch" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68adc928ac6a206f6905203d-wireless-earbuds-bluetooth-5-4-in-ear.jpg"  alt="Wireless Earbuds, Bluetooth 5.4 in Ear Headphones with Noise Cancelling Mic, 48H Playtime HiFi Stereo Bluetooth Earphones, IPX8 Waterproof Touch Control True Wireless Headphones for iPhone/Android/iOS"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R2LW76H5E-wireless-earbuds-bluetooth-5-4-in-ear-headphones-with-noise-cancelling-mic-48h-playtime-hifi-stereo-bluetooth-earphones-ipx8-waterproof-touch" >
+                        <h2 class="product-title">Wireless Earbuds, Bluetooth 5.4 in Ear Headphones with Noise Cancelling Mic, 48H ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 50
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="50"data-base-price="13.7" data-name="Wireless Earbuds, Bluetooth 5.4 in Ear Headphones with Noise Cancelling Mic, 48H Playtime HiFi Stereo Bluetooth Earphones, IPX8 Waterproof Touch Control True Wireless Headphones for iPhone/Android/iOS" data-sku="B0FVKPZTQ7" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="3" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="30" class="badge best-seller">30% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MBS5TUN7O-nc9-2024-wireless-earbuds-active-noise-cancelling-6-mics-enc-clear-call-ipx8-waterproof-in-ear-bluetooth-5-3-headphones-stereo-bass-heasets-52" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67604135c332ee61de742d3b-hybrid-active-noise-cancelling-wireless.jpg"  alt="TOZO NC9 Hybrid Active Noise Cancelling Wireless Earbuds, 6 Mics ENC Clear Call, IPX8 Waterproof, in Ear Bluetooth 5.3 Headphones Stereo Bass Ear Buds 59H Playtime with LED Display 32 EQs via APP"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MBS5TUN7O-nc9-2024-wireless-earbuds-active-noise-cancelling-6-mics-enc-clear-call-ipx8-waterproof-in-ear-bluetooth-5-3-headphones-stereo-bass-heasets-52" >
+                        <h2 class="product-title">TOZO NC9 Hybrid Active Noise Cancelling Wireless Earbuds, 6 Mics ENC Clear Call, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 137                                    <del class="product-old-price">
+                                        197                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="137"data-base-price="37.53" data-name="TOZO NC9 Hybrid Active Noise Cancelling Wireless Earbuds, 6 Mics ENC Clear Call, IPX8 Waterproof, in Ear Bluetooth 5.3 Headphones Stereo Bass Ear Buds 59H Playtime with LED Display 32 EQs via APP" data-sku="B0DD41G2NZ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="4" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="29" class="badge best-seller">29% OFF</span></div>                                    <div title="Express Delivery" class="ubuy-fulfilled">
+                            <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/new-home/images/footer/ufulfilled-icon.svg" alt="Express Delivery" height="20" width="36" />
+                    </div>
+                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1BT9Z9768-the-everyday-raycon-bluetooth-wireless-earbuds-with-microphone-stereo-sound-in-ear-bluetooth-headset-e25-true-wireless-earbuds-24-hours-playtime" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68e3d44a519b6b0a940a859f-everyday-earbuds-classic-bluetooth.jpg"  alt="Raycon Everyday Earbuds Classic Bluetooth Wireless with Microphone - Stereo Sound, Active Noise Canceling, in-Ear Bluetooth Headset True Wireless Earbuds 32 Hours Playtime (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1BT9Z9768-the-everyday-raycon-bluetooth-wireless-earbuds-with-microphone-stereo-sound-in-ear-bluetooth-headset-e25-true-wireless-earbuds-24-hours-playtime" >
+                        <h2 class="product-title">Raycon Everyday Earbuds Classic Bluetooth Wireless with Microphone - Stereo Sound, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">5K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 268                                    <del class="product-old-price">
+                                        375                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="268"data-base-price="73.42" data-name="Raycon Everyday Earbuds Classic Bluetooth Wireless with Microphone - Stereo Sound, Active Noise Canceling, in-Ear Bluetooth Headset True Wireless Earbuds 32 Hours Playtime (Black)" data-sku="B095T14D4S" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="5" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="25" class="badge best-seller">25% OFF</span></div>                                    <div title="Express Delivery" class="ubuy-fulfilled">
+                            <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/new-home/images/footer/ufulfilled-icon.svg" alt="Express Delivery" height="20" width="36" />
+                    </div>
+                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JUJ3TXIAO-go-air-tones-true-wireless-earbuds-designed-with-auto-on-and-connect-touch-controls-32-hours-bluetooth-playtime-eq3-sound-and-dual-connect" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66d0b6d128de162fde3da70a-go-air-tones-true-wireless-earbuds.jpg"  alt="JLab Go Air Pop+ Tones True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, 35H Playtime Ear Buds, Bluetooth Earbuds with Microphone, USB-C Charging Case, Dual Connect, EQ3 Sound, (1615 C)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JUJ3TXIAO-go-air-tones-true-wireless-earbuds-designed-with-auto-on-and-connect-touch-controls-32-hours-bluetooth-playtime-eq3-sound-and-dual-connect" >
+                        <h2 class="product-title">JLab Go Air Pop+ Tones True Wireless Earbuds, in Ear Headphones, Bluetooth ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 97                                    <del class="product-old-price">
+                                        130                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="97"data-base-price="26.58" data-name="JLab Go Air Pop+ Tones True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, 35H Playtime Ear Buds, Bluetooth Earbuds with Microphone, USB-C Charging Case, Dual Connect, EQ3 Sound, (1615 C)" data-sku="B0CYNVP7GV" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="6" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="30" class="badge best-seller">30% OFF</span></div>                                    <div title="Express Delivery" class="ubuy-fulfilled">
+                            <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/new-home/images/footer/ufulfilled-icon.svg" alt="Express Delivery" height="20" width="36" />
+                    </div>
+                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q57TI0ZSI-method-360-anc-wireless-earbuds-sound-by-bose-bluetooth-headphones-premium-noise-cancelling-up-to-40-hrs-battery-sweat-and-water-resistant" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67ffd8107eb5fdb5c8019070-skullcandy-method-360-anc-wireless.jpg"  alt="Skullcandy Method 360 ANC Wireless Earbuds, Sound by Bose, Bluetooth Headphones, Premium Noise Cancelling, Up to 40 Hrs Battery, Sweat and Water Resistant, Microphone for iPhone Android - True Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q57TI0ZSI-method-360-anc-wireless-earbuds-sound-by-bose-bluetooth-headphones-premium-noise-cancelling-up-to-40-hrs-battery-sweat-and-water-resistant" >
+                        <h2 class="product-title">Skullcandy Method 360 ANC Wireless Earbuds, Sound by Bose, Bluetooth Headphones, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 80%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 419                                    <del class="product-old-price">
+                                        598                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="419"data-base-price="114.79" data-name="Skullcandy Method 360 ANC Wireless Earbuds, Sound by Bose, Bluetooth Headphones, Premium Noise Cancelling, Up to 40 Hrs Battery, Sweat and Water Resistant, Microphone for iPhone Android - True Black" data-sku="B0DWC512JJ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="7" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="44" class="badge best-seller">44% OFF</span></div>                                    <div title="Express Delivery" class="ubuy-fulfilled">
+                            <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/new-home/images/footer/ufulfilled-icon.svg" alt="Express Delivery" height="20" width="36" />
+                    </div>
+                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/T2S7WBNSQ-bluetooth-headphones-wireless-earbuds-80hrs-playtime-sports-ear-buds-with-earhook-deep-bass-in-ear-noise-cancelling-mic-waterproof-earphones-with-led" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/691ff8e0572b048d88096b55-occiam-bluetooth-headphones-wireless.jpg"  alt="occiam Bluetooth Headphones Wireless Earbuds 80hrs Playtime Sports Ear Buds with Earhook Deep Bass in-Ear Noise Cancelling Mic Waterproof Earphones with LED Power Display for Workout Running Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/T2S7WBNSQ-bluetooth-headphones-wireless-earbuds-80hrs-playtime-sports-ear-buds-with-earhook-deep-bass-in-ear-noise-cancelling-mic-waterproof-earphones-with-led" >
+                        <h2 class="product-title">occiam Bluetooth Headphones Wireless Earbuds 80hrs Playtime Sports Ear Buds with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">5</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 100%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">200+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 108                                    <del class="product-old-price">
+                                        192                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="108"data-base-price="29.59" data-name="occiam Bluetooth Headphones Wireless Earbuds 80hrs Playtime Sports Ear Buds with Earhook Deep Bass in-Ear Noise Cancelling Mic Waterproof Earphones with LED Power Display for Workout Running Black" data-sku="B0FSQFPYHJ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="8" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="26" class="badge best-seller">26% OFF</span></div>                                    <div title="Express Delivery" class="ubuy-fulfilled">
+                            <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/new-home/images/footer/ufulfilled-icon.svg" alt="Express Delivery" height="20" width="36" />
+                    </div>
+                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/3VYDHB6RA-jlab-go-air-pop-true-wireless-bluetooth-earbuds-charging-case-rose-dual-connect-ipx4-sweat-resistance-bluetooth-5-1-connection-3-eq-sound" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/64bf738709bb5209c6532d9a-jlab-go-air-pop-wireless-earbuds-series.jpg"  alt="JLab Go Air Pop True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, Ear Buds with 32H Playtime, Bluetooth Earbuds with Microphone, USB Charging Case, Dual Connect, EQ3 Sound, Rose"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/3VYDHB6RA-jlab-go-air-pop-true-wireless-bluetooth-earbuds-charging-case-rose-dual-connect-ipx4-sweat-resistance-bluetooth-5-1-connection-3-eq-sound" >
+                        <h2 class="product-title">JLab Go Air Pop True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, Ear ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">400+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 96                                    <del class="product-old-price">
+                                        130                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="96"data-base-price="26.3" data-name="JLab Go Air Pop True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, Ear Buds with 32H Playtime, Bluetooth Earbuds with Microphone, USB Charging Case, Dual Connect, EQ3 Sound, Rose" data-sku="B09HN46PXL" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="9" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="46" class="badge best-seller">46% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QWA3CADMW-wireless-earbuds-bluetooth-headphones-with-noise-cancelling-mic-bluetooth-earbuds-ip7-waterproof-in-ear-earphones-36h-led-display-ear-buds-black" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/682673d8e01bb4388c39b6cd-earphones-bluetooth-wireless-earphones.jpg"  alt="Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo, Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones Clear Calls, IP7 Waterproof Bluetooth Earbuds for Laptop/Phones/Sports, Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QWA3CADMW-wireless-earbuds-bluetooth-headphones-with-noise-cancelling-mic-bluetooth-earbuds-ip7-waterproof-in-ear-earphones-36h-led-display-ear-buds-black" >
+                        <h2 class="product-title">Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo, Ear Buds with Noise ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.8</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 96%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 98                                    <del class="product-old-price">
+                                        183                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="98"data-base-price="26.85" data-name="Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo, Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones Clear Calls, IP7 Waterproof Bluetooth Earbuds for Laptop/Phones/Sports, Black" data-sku="B0FHWGB7FW" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+              
+
+                            <div class="row product-video-section">
+                                <div class="col-lg-6 col-md-8 col-sm-6 col-12 slider-banner-image p-0" itemprop="video" itemscope itemtype="https://schema.org/VideoObject">
+                                    <a class="d-flex" data-type="video" href="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/23f44a7d-0e24-4a7a-9441-544f48088eba.mp4/productVideoOptimized.mp4">
+                                    <video
+                                        class="product-list-video"
+                                        controls
+                                        muted
+                                        loop
+                                        preload="metadata"
+                                        poster="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/23f44a7d-0e24-4a7a-9441-544f48088eba.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG"
+                                        onclick="togglePlayPause(event)">
+                                        <source src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/23f44a7d-0e24-4a7a-9441-544f48088eba.mp4/productVideoOptimized.mp4" type="video/mp4">
+                                    </video>
+
+                                    </a>
+                                </div>
+
+                                                                    <div class="col-lg-6 col-md-4 col-sm-6 col-12 video-product-detail p-0 mb-sm-0 mb-2">
+                                        <div class="video-product">
+                                            <div class="row align-items-center w-100">
+                                                <div class="col-12 p-0">
+                                                    <div class="row justify-content-center">
+                                                        <div class="col-lg-5 col-md-6 col-sm-4 col-3 video-product-img">
+                                                            <div>
+                                                                <a href="https://www.ubuy.qa/en/product/QE4Z2WFC4-bluetooth-headphones-wireless-stereo-sound-lightweight-design-foldable-and-rechargeable-great-for-home-office-and-outdoor-activities">
+                                                                    <img src="https://m.media-amazon.com/images/I/71IviTZUf8L._AC_US218_.jpg" alt="GOLREX Noise Cancelling Ear Buds Wireless Earbuds Bluetooth Headphones with 80H Playtime, Dual LED Display, Wireless Charging Case, Over-Ear Hooks Earphones for Sports Running Gym Workout Black " style="max-width: 100%;">
+                                                                </a>
+
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-lg-7 col-md-12 col-sm-8 col-9">
+                                                            
+                                                                <div class="video-card-badges badge best-seller">
+                                                                    <span class="discount-badge">43% OFF</span>
+                                                                </div>
+                                                                                                                        <div class="d-flex justify-content-between align-items-center mt-sm-3 mt-1 mb-lg-3 mb-1">
+                                                                <div class="video-store-flag d-flex align-items-center">
+                                                                    <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="store-img" alt="US Store"  height='15' width='25' >
+                                                                    <p class="video-store-title m-0 ml-2">US Store</p>
+                                                                </div>
+                                                                <div class="d-none" testing_data="https://www.ubuy.qa/en/"></div>
+                                                                <a href="https://www.ubuy.qa/en/brand/">
+                                                                    <div class="brand_name"><span></span></div>
+                                                                </a>
+                                                            </div>
+
+                                                            <a href="https://www.ubuy.qa/en/product/QE4Z2WFC4-bluetooth-headphones-wireless-stereo-sound-lightweight-design-foldable-and-rechargeable-great-for-home-office-and-outdoor-activities">
+                                                                <h2 class="video-product_heading mb-sm-2 mb-1">GOLREX Noise Cancelling Ear Buds Wireless Earbuds Bluetooth Headphones with 80H Playtime, Dual LED Display, Wireless Charging Case, Over-Ear Hooks Earphones for Sports Running Gym Workout Black </h2>
+                                                            </a>
+                                                            <div class="rating-sec">
+    <div class="rating mr-2">5</div>
+    <div class="star-rating">
+        <div class="d-flex align-items-center fill" style="width: 100%; overflow:hidden;">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+        </div>
+        <div class="d-flex align-items-center">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+    </div>
+    <div class="reviews"></div>
+</div>
+                                                                                                                            <div class="ub_purchase-count">
+                                                                    <p class="m-0">1K+ bought</p>
+                                                                </div>
+                                                                                                                        <p class="mb-0 video-product_price">
+                                                                QAR 419                                                                                                                                    <span class="original-price"><del class="product-old-price" style="font-size:80%">731                                                                        </del></span>
+
+                                                                                                                            </p>
+                                                                                                                    </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+ 
+                        <div class="store_promotion_banner_hr" testing = "postion_data"><a href='https://www.ubuy.qa/en/shop-import-products-from-germany' target='_blank'><img alt='Europe promotions' src='https://d2ati23fc66y9j.cloudfront.net/listing-page/store-promotions/europe/europe-strip.jpg.webp' class='img-fluid bnpl-list-vr' height='90' width='970'></a></div>        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="10" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="48" class="badge best-seller">48% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/B4VIQVEP6-p20i" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68caddf1128b658b630bcade-soundcore-by-anker-p20i-true-wireless.jpg"  alt="Soundcore by Anker P20i True Wireless Earbuds, 10mm Drivers with Big Bass, Bluetooth 5.3, 30H Long Playtime, Water-Resistant, 2 Mics for AI Clear Calls, 22 Preset EQs, Customization via App"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/B4VIQVEP6-p20i" >
+                        <h2 class="product-title">Soundcore by Anker P20i True Wireless Earbuds, 10mm Drivers with Big Bass, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 103                                    <del class="product-old-price">
+                                        197                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="103"data-base-price="28.22" data-name="Soundcore by Anker P20i True Wireless Earbuds, 10mm Drivers with Big Bass, Bluetooth 5.3, 30H Long Playtime, Water-Resistant, 2 Mics for AI Clear Calls, 22 Preset EQs, Customization via App" data-sku="B0BTYCRJSS" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="11" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="36" class="badge best-seller">36% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QVMLDL7KW-36-4-door-french-door-refrigerator-with-27-6-cu-ft-total-capacity-in-fingerprint-resistant-stainless-steel-wireless-bluetooth" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/69003d2b13f2f0c68708e261-wireless-earbuds-bluetooth-5-3-ear-buds.jpg"  alt="Wireless Earbuds Bluetooth 5.3 Ear Buds, Hi-Fi Stereo Bass Ear Buds with 48H Playtime &amp;amp; LED Display, Lightweight in-Ear Headphones with Mic, IPX7 Waterproof, Touch Control for iPhone"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QVMLDL7KW-36-4-door-french-door-refrigerator-with-27-6-cu-ft-total-capacity-in-fingerprint-resistant-stainless-steel-wireless-bluetooth" >
+                        <h2 class="product-title">Wireless Earbuds Bluetooth 5.3 Ear Buds, Hi-Fi Stereo Bass Ear Buds with 48H ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">9K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 87                                    <del class="product-old-price">
+                                        137                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="87"data-base-price="23.84" data-name="Wireless Earbuds Bluetooth 5.3 Ear Buds, Hi-Fi Stereo Bass Ear Buds with 48H Playtime &amp; LED Display, Lightweight in-Ear Headphones with Mic, IPX7 Waterproof, Touch Control for iPhone" data-sku="B0FQ5RFBJB" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="12" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="37" class="badge best-seller">37% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/8EIH8V7DU-jbl-vibe-beam" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/653101f7cab323517a3a7968-jbl-vibe-beam-true-wireless-headphones.jpg"  alt="JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water &amp;amp; Dust Resistant, Hands-free call with VoiceAware, Up to 32 hours of battery life (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/8EIH8V7DU-jbl-vibe-beam" >
+                        <h2 class="product-title">JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water &amp; Dust Resistant, Hands-free call with VoiceAware, Up to 32 hours of battery life (Black)" data-sku="B0BQPNMXQV" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="13" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="32" class="badge best-seller">32% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JOE98VN0I-wireless-earbuds-bluetooth-5-3-headphones-40hrs-playback-stereo-ear-buds-with-led-display-charging-case-ipx5-waterproof-in-ear-earphones-with" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67b88a5b87b2cd10897f84d4-wireless-earbuds-bluetooth-5-3.jpg"  alt="Wireless Earbuds Bluetooth 5.3 Headphones, 40Hrs Playback Stereo Ear Buds with LED Display Charging Case IPX7 Waterproof in-Ear Earphones with Mic for Phone Tablet Laptop Sports, White"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JOE98VN0I-wireless-earbuds-bluetooth-5-3-headphones-40hrs-playback-stereo-ear-buds-with-led-display-charging-case-ipx5-waterproof-in-ear-earphones-with" >
+                        <h2 class="product-title">Wireless Earbuds Bluetooth 5.3 Headphones, 40Hrs Playback Stereo Ear Buds with LED ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 91                                    <del class="product-old-price">
+                                        134                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="91"data-base-price="24.93" data-name="Wireless Earbuds Bluetooth 5.3 Headphones, 40Hrs Playback Stereo Ear Buds with LED Display Charging Case IPX7 Waterproof in-Ear Earphones with Mic for Phone Tablet Laptop Sports, White" data-sku="B0D5HG7TC3" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="14" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="85" class="badge best-seller">85% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R3JZR38OA-trausi-wireless-earbuds-bluetooth-5-4-headphones-true-wireless-stereo-earphones-with-noise-cancelling-mic-ipx7-waterproof-comfort-fit-and-fast" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/690b62f7201dc77b2409a11d-wireless-earbuds-bluetooth-5-4.jpg"  alt="Wireless Earbuds, Bluetooth 5.4 Headphones, True Wireless Stereo Earphones with Noise Cancelling Mic, IPX7 Waterproof, Comfort Fit and Fast Charging Ear Buds (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R3JZR38OA-trausi-wireless-earbuds-bluetooth-5-4-headphones-true-wireless-stereo-earphones-with-noise-cancelling-mic-ipx7-waterproof-comfort-fit-and-fast" >
+                        <h2 class="product-title">Wireless Earbuds, Bluetooth 5.4 Headphones, True Wireless Stereo Earphones with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.9</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 98%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 108                                    <del class="product-old-price">
+                                        731                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="108"data-base-price="29.59" data-name="Wireless Earbuds, Bluetooth 5.4 Headphones, True Wireless Stereo Earphones with Noise Cancelling Mic, IPX7 Waterproof, Comfort Fit and Fast Charging Ear Buds (Black)" data-sku="B0FX56V8L1" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="15" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="37" class="badge best-seller">37% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/8FMS5YBNQ-jbl-vibe-beam" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/64a4604f536e7634a314ad2f-jbl-wave-beam-fully-wireless-earphones.jpg"  alt="JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water &amp;amp; Dust Resistant, Hands-free call with VoiceAware, Up to 32 hours of battery life (White)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/8FMS5YBNQ-jbl-vibe-beam" >
+                        <h2 class="product-title">JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="JBL Vibe Beam - True Wireless JBL Deep Bass Sound Earbuds, Bluetooth 5.2, Water &amp; Dust Resistant, Hands-free call with VoiceAware, Up to 32 hours of battery life (White)" data-sku="B0BQPGJ9LQ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="16" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="9" class="badge best-seller">9% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/40HRCJL80-tagry-bluetooth-headphones-true-wireless-earbuds-60h-playback-led-power-display-earphones-with-wireless-charging-case-ipx5-waterproof-in-ear-earbuds" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/658b14183b9d0965c91cf7ae-tagry-bluetooth-headphones-true-wireless.jpg"  alt="TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/40HRCJL80-tagry-bluetooth-headphones-true-wireless-earbuds-60h-playback-led-power-display-earphones-with-wireless-charging-case-ipx5-waterproof-in-ear-earbuds" >
+                        <h2 class="product-title">TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 179                                    <del class="product-old-price">
+                                        197                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="179"data-base-price="49.04" data-name="TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports" data-sku="B09DT48V16" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="17" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="86" class="badge best-seller">86% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QXZ8SNY60-jaddsa-full-sized-electrical-appliances-double-door-stainless-steel-2-large-freezer-drawers-full-size-counter-depth-ideal-for-kitchen" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/691d1232ca68be8813059f9b-wireless-earbuds-enc-sport-ear-buds.jpg"  alt="Wireless Earbuds, ENC Sport Ear Buds with Multifunctional Touch Screen, Bluetooth 5.4 Headphones, Bass Stereo Sound, IPX7 Waterproof Over-Ear Earbuds for Running/Workout/Gym-Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QXZ8SNY60-jaddsa-full-sized-electrical-appliances-double-door-stainless-steel-2-large-freezer-drawers-full-size-counter-depth-ideal-for-kitchen" >
+                        <h2 class="product-title">Wireless Earbuds, ENC Sport Ear Buds with Multifunctional Touch Screen, Bluetooth ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.8</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 96%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 126                                    <del class="product-old-price">
+                                        909                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="126"data-base-price="34.52" data-name="Wireless Earbuds, ENC Sport Ear Buds with Multifunctional Touch Screen, Bluetooth 5.4 Headphones, Bass Stereo Sound, IPX7 Waterproof Over-Ear Earbuds for Running/Workout/Gym-Black" data-sku="B0FTHPS8LZ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="18" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="58" class="badge best-seller">58% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/B9FFG9KHS-jbl-tune-buds-true-wireless-noise-cancelling-earbuds-black" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6448b9d5e9f78d2717270ea9-jbl-tune-buds-true-wireless-noise.jpg"  alt="JBL Tune Buds - True wireless Noise Cancelling earbuds, JBL Pure Bass Sound, Bluetooth 5.3, 4-Mic technology for Crisp, Clear Calls, Up to 48 hours of battery life, Water and dust resistant (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/B9FFG9KHS-jbl-tune-buds-true-wireless-noise-cancelling-earbuds-black" >
+                        <h2 class="product-title">JBL Tune Buds - True wireless Noise Cancelling earbuds, JBL Pure Bass Sound, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.1</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 82%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">7K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197                                    <del class="product-old-price">
+                                        464                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="JBL Tune Buds - True wireless Noise Cancelling earbuds, JBL Pure Bass Sound, Bluetooth 5.3, 4-Mic technology for Crisp, Clear Calls, Up to 48 hours of battery life, Water and dust resistant (Black)" data-sku="B0C1QWWZR4" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="19" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="13" class="badge best-seller">13% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/7PCWU4RYO-true-wireless-earbuds-white-bluetooth-5-3-with-microphone-for-working-out-noise-canceling-blue-tooth-ear-buds-deep-bass-tws-wireless-earphones-with" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/69039d0ee940d02c9b0a1201-true-wireless-earbuds-white-bluetooth.jpg"  alt="True Wireless Earbuds White Bluetooth 5.3 with Microphone for Working Out Noise Canceling Blue Tooth Ear Buds Deep Bass TWS Wireless Earphones with Charging Case in Ear Headphone for iPhone Android"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/7PCWU4RYO-true-wireless-earbuds-white-bluetooth-5-3-with-microphone-for-working-out-noise-canceling-blue-tooth-ear-buds-deep-bass-tws-wireless-earphones-with" >
+                        <h2 class="product-title">True Wireless Earbuds White Bluetooth 5.3 with Microphone for Working Out Noise ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 113                                    <del class="product-old-price">
+                                        130                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="113"data-base-price="30.96" data-name="True Wireless Earbuds White Bluetooth 5.3 with Microphone for Working Out Noise Canceling Blue Tooth Ear Buds Deep Bass TWS Wireless Earphones with Charging Case in Ear Headphone for iPhone Android" data-sku="B0B92YY65J" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="20" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="26" class="badge best-seller">26% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/4YRIOPEK6-tagry-bluetooth-headphones-true-wireless-earbuds-60h-playback-led-power-display-earphones-with-wireless-charging-case-ipx5-waterproof-in-ear-earbuds" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/632e555a5715b375211cad96-tagry-bluetooth-headphones-true-wireless.jpg"  alt="TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/4YRIOPEK6-tagry-bluetooth-headphones-true-wireless-earbuds-60h-playback-led-power-display-earphones-with-wireless-charging-case-ipx5-waterproof-in-ear-earbuds" >
+                        <h2 class="product-title">TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">7K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 179                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="179"data-base-price="49.04" data-name="TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports" data-sku="B09LD1T57H" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="21" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MV8EX9TJ6-e310-true-wireless-stereo-earbuds-bluetooth-5-3-environment-noise-cancelling-usb-c-charging-5-hour-music-play-time-1-5-hour-charge-time-white" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67ffd4ef3de95e44230c2a86-e310-true-wireless-stereo-earbuds.jpg"  alt="Lenovo E310 True Wireless Stereo Earbuds Bluetooth 5.3 ENC Noise-Cancelling with 13mm Speaker Type-C Charging 20h Battery Life for Music Calls Comfortable Fit Wireless - White"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/MV8EX9TJ6-e310-true-wireless-stereo-earbuds-bluetooth-5-3-environment-noise-cancelling-usb-c-charging-5-hour-music-play-time-1-5-hour-charge-time-white" >
+                        <h2 class="product-title">Lenovo E310 True Wireless Stereo Earbuds Bluetooth 5.3 ENC Noise-Cancelling with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">3.9</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 78%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">500+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 117
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="117"data-base-price="32.05" data-name="Lenovo E310 True Wireless Stereo Earbuds Bluetooth 5.3 ENC Noise-Cancelling with 13mm Speaker Type-C Charging 20h Battery Life for Music Calls Comfortable Fit Wireless - White" data-sku="B0DJH3FC1V" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="22" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QIKXV90N2-doubc-sleep-earbuds-for-comfortable-rest-noise-blocking" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/688079563249d1337703407a-sleep-ear-buds-2025-true-wireless.jpg"  alt="Sleep Ear Buds, 2025 True Wireless Earbuds, Ultra-Mini Bluetooth 5.4 Earbuds for Side Sleepers, 53H Play Hi-Fi Stereo 3D Bass Noise Cancelling Bluetooth headphones, USB C, IP7 Waterproof LED Earphones"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QIKXV90N2-doubc-sleep-earbuds-for-comfortable-rest-noise-blocking" >
+                        <h2 class="product-title">Sleep Ear Buds, 2025 True Wireless Earbuds, Ultra-Mini Bluetooth 5.4 Earbuds for ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">3.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 64%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 286
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="286"data-base-price="78.36" data-name="Sleep Ear Buds, 2025 True Wireless Earbuds, Ultra-Mini Bluetooth 5.4 Earbuds for Side Sleepers, 53H Play Hi-Fi Stereo 3D Bass Noise Cancelling Bluetooth headphones, USB C, IP7 Waterproof LED Earphones" data-sku="B0FGTTPVGR" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+        
+<script type="text/javascript">
+    var showing_str = '';
+
+    if (showing_str != '') {
+        jQuery(".category-search h1").removeClass('d-none');
+        jQuery(".page-title.usstore").addClass('has-instead');
+        jQuery(".category-search h1 span").html('Results for - ' + showing_str);
+        /*jQuery("title").html('');
+         jQuery("li.breadcrumb-item.active").html('');*/
+        jQuery("#search-instead").removeClass("d-none");
+        jQuery("#search-instead").parent().addClass("search-inseted-show");
+        jQuery("#a-search-instead").html('true wireless stereo earbuds');
+        jQuery("#a-search-instead").attr("href", 'https://www.ubuy.qa/en/search?ref_p=ser_tp&q=true wireless stereo earbuds&dc=1');
+    }
+</script>
+    <script type="text/javascript">
+        if (typeof search_items_id_call !== "undefined") {
+            search_items_id_call('["R2LW76H5E","MBS5TUN7O","1BT9Z9768","JUJ3TXIAO","Q57TI0ZSI","T2S7WBNSQ","3VYDHB6RA","QWA3CADMW","B4VIQVEP6","QVMLDL7KW","8EIH8V7DU","JOE98VN0I","R3JZR38OA","8FMS5YBNQ","40HRCJL80","QXZ8SNY60","B9FFG9KHS","7PCWU4RYO","4YRIOPEK6","MV8EX9TJ6","QIKXV90N2"]');
+        }
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery('.product-list-video').each(function() {
+                var video = jQuery(this);
+                video.prop('muted', true);
+                video.get(0).play().catch(function(error) {
+                    console.error('Autoplay failed for one of the videos:', error);
+                });
+            });
+        });
+    </script>
+<script>var productListPagination="<a id=\"faq-search-mobile-link\" class=\"faq-search-mobile-link\" href=\"javascript:void(0);\"><i class=\"far fa-question-circle\"><\/i>General Questions<\/a>\n    <div class=\"store-filter clearfix w-100\">\n        <nav aria-label=\"Page navigation example\">\n\n            <ul class=\"pagination justify-content-center mt-4 mb-4\">\n                                    <li class=\"active page-item\" title=\"1\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"1\" data-toggle='' data-pageno=\"1\">1<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"2\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"2\" data-toggle='page-usstore' data-pageno=\"2\">2<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"3\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"3\" data-toggle='page-usstore' data-pageno=\"3\">3<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"4\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"4\" data-toggle='page-usstore' data-pageno=\"4\">4<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"5\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"5\" data-toggle='page-usstore' data-pageno=\"5\">5<\/a>\n                    <\/li>\n                                        <li title=\"Next\" class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"Next Page\" data-toggle=\"page-usstore\" data-pageno=\"2\"><em class=\"fa fa-angle-right\"><\/em><\/a>\n                    <\/li>\n                            <\/ul>\n        <\/nav>\n    <\/div>\n    <script>\n    var total_products = '1,000';\n    var pagination_total_page = '20';\n    pagination_total_page = parseInt(pagination_total_page);\n    if (pagination_total_page > 0) {\n        var pagination_current_page = '1';\n        var pagination_item_start = 48 * (pagination_current_page - 1) + 1;\n        var pagination_item_end = 48 * (pagination_current_page);\n        \/\/pagination_total_page = pagination_total_page * 48;\n        jQuery(\"#catgory-pagination-text\").removeClass(\"d-none\");\n        var pagination_text = '<a href=\"javascript:void(0)\"><span>' + pagination_item_start + '-' + pagination_item_end + '<\/span> of <span>' + total_products + ' Products<\/span><\/a>';\n        jQuery(\"#catgory-pagination-text\").html(pagination_text);\n    } else {\n        jQuery(\"#catgory-pagination-text\").addClass(\"d-none\");\n    }\n\n    var faqlink = jQuery(\".faq-search-mobile-link\");\n    var faqaccordian = jQuery(\"#search-faq-accordion\");\n    if (faqlink.length > 0) {\n        faqlink.click(function () {\n            jQuery(\".search-filter-accordion-container\").addClass(\"mobile-layout\");\n            jQuery(\".faq-overlay\").fadeIn();\n            jQuery(\".search-filter-accordion-container.mobile-layout\").fadeIn();\n            jQuery(\"body\").addClass(\"noscroll\");\n        });\n    }\n    if (faqaccordian.length <= 0) {\n        jQuery(\"#faq-search-mobile-link\").hide();\n    }\n<\/script>"</script>

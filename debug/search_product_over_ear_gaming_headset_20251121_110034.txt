@@ -1,0 +1,1160 @@
+Keyword: over ear gaming headset
+Request URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoib3ZlciBlYXIgZ2FtaW5nIGhlYWRzZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYjNabGNtVmhjbWRoYldsdVoyaGxZV1J6WlhReWZHRXhZekkwTWpSa00yRmlOelF6TkRKbE5EUmpaRFkwWlRkbE56YzJaREkxWWpoaU1tUmpORE0yWkdVd01tSmlZak0yTlRNMU1qWTRNVGd3T1dZMU1XVjhaRE0xTURZd1ltRmxaV0poTldVNE1UTXhZV1k0TmpNME5UZ3pNREJrWWpnNU4ySTRZVFk1TkdFNU5XTmhNR1k1WW1FeU56VmhZekkyTnpjMk9EVmtZdz09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+Wait Time (ms): 0
+Response Time (ms): 83
+Product Count: 36
+
+----- RAW RESPONSE BODY -----
+<input type="hidden" id="all_brands" value='W3sibmFtZSI6IlNvbnkiLCJ2YWx1ZSI6IlNvbnkifSx7Im5hbWUiOiJKQkwiLCJ2YWx1ZSI6IkpCTCJ9LHsibmFtZSI6IlNrdWxsY2FuZHkiLCJ2YWx1ZSI6IlNrdWxsY2FuZHkifSx7Im5hbWUiOiJSYXplciIsInZhbHVlIjoiUmF6ZXIifSx7Im5hbWUiOiJMb2dpdGVjaCIsInZhbHVlIjoiTG9naXRlY2gifV0=' />
+<input type="hidden" id="all_categories" value='W10=' />
+<input type="hidden" id="all_skus" value='W10=' />
+        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="2" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="81" class="badge best-seller">81% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R29E44T12-krysenix-wireless-gaming-headset-white-black" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/69174d3cfaf9df006005b438-wireless-gaming-headset-with-noise.jpg"  alt="Krysenix Wireless Gaming Headset with Noise Canceling Microphone for PC, PS5, PS4, Switch, Mac, 2.4 GHz Wireless &amp;amp; Bluetooth 5.4 Gaming Headphones, Cool RGB Lighting, 50Hr Battery, 50mm Drivers"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/R29E44T12-krysenix-wireless-gaming-headset-white-black" >
+                        <h2 class="product-title">Krysenix Wireless Gaming Headset with Noise Canceling Microphone for PC, PS5, PS4, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 170                                    <del class="product-old-price">
+                                        909                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="170"data-base-price="46.58" data-name="Krysenix Wireless Gaming Headset with Noise Canceling Microphone for PC, PS5, PS4, Switch, Mac, 2.4 GHz Wireless &amp; Bluetooth 5.4 Gaming Headphones, Cool RGB Lighting, 50Hr Battery, 50mm Drivers" data-sku="B0FPXGP92P" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="3" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="42" class="badge best-seller">42% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/6KUH8A-razer-blackshark-v2-x-gaming-headset-7-1-surround-sound-50mm-drivers-memory-foam-cushion-pc-ps4-ps5-nintendo-switch-xbox-one-xbox-series-x-s-mobile-3" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/654d96369b3096240d011120-razer-blackshark-v2-x-gaming-headset.jpg"  alt="Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory Foam Cushion - For PC, PS4, PS5, Switch - 3.5mm Audio Jack - Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/6KUH8A-razer-blackshark-v2-x-gaming-headset-7-1-surround-sound-50mm-drivers-memory-foam-cushion-pc-ps4-ps5-nintendo-switch-xbox-one-xbox-series-x-s-mobile-3" >
+                        <h2 class="product-title">Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">7K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 166                                    <del class="product-old-price">
+                                        286                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="166"data-base-price="45.48" data-name="Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory Foam Cushion - For PC, PS4, PS5, Switch - 3.5mm Audio Jack - Black" data-sku="B086PKMZ21" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="4" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="40" class="badge best-seller">40% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QE48GOP1G-aoc-wireless-gaming-headset-for-ps5-ps4-nintendo-switch-pc-bluetooth-5-4-2-4ghz-gaming-headphones-with-noise-canceling-mic-rgb-type-c" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68570cc2db4c120e5f0dec2c-aoc.jpg"  alt="AOC Wireless Gaming Headset Compatible with PS5/4, Nintendo Switch, PC, Bluetooth 5.4 &amp;amp; 2.4GHz Gaming Headphones with Noise Canceling Mic, RGB, Type-C, 20ms Latency, 45H, 7.1 Virtual Surround- Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QE48GOP1G-aoc-wireless-gaming-headset-for-ps5-ps4-nintendo-switch-pc-bluetooth-5-4-2-4ghz-gaming-headphones-with-noise-canceling-mic-rgb-type-c" >
+                        <h2 class="product-title">AOC Wireless Gaming Headset Compatible with PS5/4, Nintendo Switch, PC, Bluetooth ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 171                                    <del class="product-old-price">
+                                        286                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="171"data-base-price="46.85" data-name="AOC Wireless Gaming Headset Compatible with PS5/4, Nintendo Switch, PC, Bluetooth 5.4 &amp; 2.4GHz Gaming Headphones with Noise Canceling Mic, RGB, Type-C, 20ms Latency, 45H, 7.1 Virtual Surround- Black" data-sku="B0F8MP6H9S" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="5" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="31" class="badge best-seller">31% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QD2QYQAA8-quantum-100m2-wired-over-ear-gaming-headset-with-omnidirectional-detachable-mic-with-mute-option-and-fabric-covered-memory-foam-ear-cushions" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66fd37b866eded7a784fb9d6-jbl-quantum-100-m2.jpg"  alt="JBL Quantum 100M2 - Wired Over-Ear Gaming Headset with omnidirectional, Detachable mic with Mute Option and Fabric-Covered Memory Foam Ear Cushions, Compatible with All Platforms (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QD2QYQAA8-quantum-100m2-wired-over-ear-gaming-headset-with-omnidirectional-detachable-mic-with-mute-option-and-fabric-covered-memory-foam-ear-cushions" >
+                        <h2 class="product-title">JBL Quantum 100M2 - Wired Over-Ear Gaming Headset with omnidirectional, Detachable ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">400+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152                                    <del class="product-old-price">
+                                        219                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="JBL Quantum 100M2 - Wired Over-Ear Gaming Headset with omnidirectional, Detachable mic with Mute Option and Fabric-Covered Memory Foam Ear Cushions, Compatible with All Platforms (Black)" data-sku="B0DRM949PC" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="6" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="35" class="badge best-seller">35% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1XA781K-jbl-quantum-400-wired-over-ear-gaming-headphones-with-usb-and-game-chat-balance-dial-black" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6730425acf885f4a213ba1fd-jbl-quantum-400-wired-over-ear-gaming.jpg"  alt="JBL Quantum 400 - USB over-ear gaming headset with game-chat balance dial, JBL QuantumSURROUND and DTS, Voice focus directional flip-up mic and memory foam ear cushions (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1XA781K-jbl-quantum-400-wired-over-ear-gaming-headphones-with-usb-and-game-chat-balance-dial-black" >
+                        <h2 class="product-title">JBL Quantum 400 - USB over-ear gaming headset with game-chat balance dial, JBL ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">300+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 330                                    <del class="product-old-price">
+                                        508                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="330"data-base-price="90.41" data-name="JBL Quantum 400 - USB over-ear gaming headset with game-chat balance dial, JBL QuantumSURROUND and DTS, Voice focus directional flip-up mic and memory foam ear cushions (Black)" data-sku="B084CZDX61" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="7" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="52" class="badge best-seller">52% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1ORJS0RBA-turtle-beach-recon-200-gen-2-powered-gaming-headset-for-xbox-series-x-s-xbox-one-ps5-ps4-nintendo-switch-more-white-xbox" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/635b5e459e796c521b0c61e2-turtle-beach-recon-200-white-amplified.jpg"  alt="Turtle Beach Recon 200 Gen 2 Powered Gaming Headset - Xbox Series X, Xbox Series S &amp;amp; Xbox One, PS5, PS4, Mobile &amp;amp; PC with 3.5mm - Bass Boost, Memory Foam, White"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1ORJS0RBA-turtle-beach-recon-200-gen-2-powered-gaming-headset-for-xbox-series-x-s-xbox-one-ps5-ps4-nintendo-switch-more-white-xbox" >
+                        <h2 class="product-title">Turtle Beach Recon 200 Gen 2 Powered Gaming Headset - Xbox Series X, Xbox Series S ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 137                                    <del class="product-old-price">
+                                        286                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="137"data-base-price="37.53" data-name="Turtle Beach Recon 200 Gen 2 Powered Gaming Headset - Xbox Series X, Xbox Series S &amp; Xbox One, PS5, PS4, Mobile &amp; PC with 3.5mm - Bass Boost, Memory Foam, White" data-sku="B099M73BF2" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="8" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="38" class="badge best-seller">38% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/3EIBZC-bengoo-g9000-stereo-gaming-headset-for-ps4-pc-xbox-one-ps5-controller-noise-cancelling-over-ear-headphones-with-mic-led-light-bass-surround-soft-memor" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/632d6b26e7933d268c477089-bengoo-g9000-stereo-gaming-headset-for.jpg"  alt="BENGOO G9000 Stereo Gaming Headset for PS4 PC Xbox One PS5 Controller, Noise Cancelling Over Ear Headphones with Mic, LED Light, 7.1 Surround Sound, Soft Memory Earmuffs for Nintendo Xbox Series X|S"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/3EIBZC-bengoo-g9000-stereo-gaming-headset-for-ps4-pc-xbox-one-ps5-controller-noise-cancelling-over-ear-headphones-with-mic-led-light-bass-surround-soft-memor" >
+                        <h2 class="product-title">BENGOO G9000 Stereo Gaming Headset for PS4 PC Xbox One PS5 Controller, Noise ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">10K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 94                                    <del class="product-old-price">
+                                        152                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="94"data-base-price="25.75" data-name="BENGOO G9000 Stereo Gaming Headset for PS4 PC Xbox One PS5 Controller, Noise Cancelling Over Ear Headphones with Mic, LED Light, 7.1 Surround Sound, Soft Memory Earmuffs for Nintendo Xbox Series X|S" data-sku="B01H6GUCCQ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="9" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="41" class="badge best-seller">41% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1O71VZHVS-razer-blackshark-v2-x-gaming-headset-7-1-surround-sound-50mm-drivers-memory-foam-cushion-for-pc-ps4-ps5-switch-xbox-one-xbox-series-x" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66a51e5cc95e587a12551682-blackshark-v2-x-gaming-headset-7-1.jpg"  alt="Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory Foam Cushion - for PC, PS4, PS5, Switch - 3.5mm Audio Jack - Green"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1O71VZHVS-razer-blackshark-v2-x-gaming-headset-7-1-surround-sound-50mm-drivers-memory-foam-cushion-for-pc-ps4-ps5-switch-xbox-one-xbox-series-x" >
+                        <h2 class="product-title">Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 170                                    <del class="product-old-price">
+                                        286                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="170"data-base-price="46.58" data-name="Razer BlackShark V2 X Gaming Headset: 7.1 Surround Sound - 50mm Drivers - Memory Foam Cushion - for PC, PS4, PS5, Switch - 3.5mm Audio Jack - Green" data-sku="B09CLWQ45V" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+              
+
+                            <div class="row product-video-section">
+                                <div class="col-lg-6 col-md-8 col-sm-6 col-12 slider-banner-image p-0" itemprop="video" itemscope itemtype="https://schema.org/VideoObject">
+                                    <a class="d-flex" data-type="video" href="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5e0a8e63-44d9-4ae5-98be-b497f8d7cf31.mp4/productVideoOptimized.mp4">
+                                    <video
+                                        class="product-list-video"
+                                        controls
+                                        muted
+                                        loop
+                                        preload="metadata"
+                                        poster="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5e0a8e63-44d9-4ae5-98be-b497f8d7cf31.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG"
+                                        onclick="togglePlayPause(event)">
+                                        <source src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5e0a8e63-44d9-4ae5-98be-b497f8d7cf31.mp4/productVideoOptimized.mp4" type="video/mp4">
+                                    </video>
+
+                                    </a>
+                                </div>
+
+                                                                    <div class="col-lg-6 col-md-4 col-sm-6 col-12 video-product-detail p-0 mb-sm-0 mb-2">
+                                        <div class="video-product">
+                                            <div class="row align-items-center w-100">
+                                                <div class="col-12 p-0">
+                                                    <div class="row justify-content-center">
+                                                        <div class="col-lg-5 col-md-6 col-sm-4 col-3 video-product-img">
+                                                            <div>
+                                                                <a href="https://www.ubuy.qa/en/product/C0ZEBNT9C-fifine-gaming-headset-for-pc-usb-streaming-headset-with-3-5mm-headphones-jack-detachable-microphone-7-1-surround-sound-for-ps4-ps5-over-ear-black">
+                                                                    <img src="https://m.media-amazon.com/images/I/7158M67MH3L._AC_US218_.jpg" alt="FIFINE Wired Gaming Headset, USB Headphone with 7.1 Surround Sound, Detachable Microphone, Control Box, 3.5mm Headphones Jack, Over-Ear Headset for PC/PS5/Xbox/Switch, Black-AmpliGame H9 " style="max-width: 100%;">
+                                                                </a>
+
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-lg-7 col-md-12 col-sm-8 col-9">
+                                                            
+                                                                <div class="video-card-badges badge best-seller">
+                                                                    <span class="discount-badge">13% OFF</span>
+                                                                </div>
+                                                                                                                        <div class="d-flex justify-content-between align-items-center mt-sm-3 mt-1 mb-lg-3 mb-1">
+                                                                <div class="video-store-flag d-flex align-items-center">
+                                                                    <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="store-img" alt="US Store"  height='15' width='25' >
+                                                                    <p class="video-store-title m-0 ml-2">US Store</p>
+                                                                </div>
+                                                                <div class="d-none" testing_data="https://www.ubuy.qa/en/"></div>
+                                                                <a href="https://www.ubuy.qa/en/brand/">
+                                                                    <div class="brand_name"><span></span></div>
+                                                                </a>
+                                                            </div>
+
+                                                            <a href="https://www.ubuy.qa/en/product/C0ZEBNT9C-fifine-gaming-headset-for-pc-usb-streaming-headset-with-3-5mm-headphones-jack-detachable-microphone-7-1-surround-sound-for-ps4-ps5-over-ear-black">
+                                                                <h2 class="video-product_heading mb-sm-2 mb-1">FIFINE Wired Gaming Headset, USB Headphone with 7.1 Surround Sound, Detachable Microphone, Control Box, 3.5mm Headphones Jack, Over-Ear Headset for PC/PS5/Xbox/Switch, Black-AmpliGame H9 </h2>
+                                                            </a>
+                                                            <div class="rating-sec">
+    <div class="rating mr-2">4.3</div>
+    <div class="star-rating">
+        <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+        </div>
+        <div class="d-flex align-items-center">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+    </div>
+    <div class="reviews"></div>
+</div>
+                                                                                                                            <div class="ub_purchase-count">
+                                                                    <p class="m-0">1K+ bought</p>
+                                                                </div>
+                                                                                                                        <p class="mb-0 video-product_price">
+                                                                QAR 163                                                                                                                                    <span class="original-price"><del class="product-old-price" style="font-size:80%">188                                                                        </del></span>
+
+                                                                                                                            </p>
+                                                                                                                    </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+ 
+                        <div class="store_promotion_banner_hr" testing = "postion_data"><a href='https://www.ubuy.qa/en/shop-import-products-from-japan' target='_blank'><img alt='Japan promotions' src='https://d2ati23fc66y9j.cloudfront.net/listing-page/store-promotions/japan/japan-strip.jpg.webp' class='img-fluid bnpl-list-vr' height='90' width='970'></a></div>        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="10" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="37" class="badge best-seller">37% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/7C2RING8W-hyperx-cloud-stinger-2-gaming-headset-dts-headphonex-spatial-audio-lightweight-over-ear-headset-with-mic-swivel-to-mute-function-50mm-drivers" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6665980502d75773c65d97a9-hyperx-cloud-stinger-2-core-gaming.jpg"  alt="HyperX Cloud Stinger 2 &ndash; Gaming Headset, DTS Headphone:X Spatial Audio, Lightweight Over-Ear Headset with mic, Swivel-to-Mute Function, 50mm Drivers, PC Compatible, Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/7C2RING8W-hyperx-cloud-stinger-2-gaming-headset-dts-headphonex-spatial-audio-lightweight-over-ear-headset-with-mic-swivel-to-mute-function-50mm-drivers" >
+                        <h2 class="product-title">HyperX Cloud Stinger 2 – Gaming Headset, DTS Headphone:X Spatial Audio, Lightweight O ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="HyperX Cloud Stinger 2 – Gaming Headset, DTS Headphone:X Spatial Audio, Lightweight Over-Ear Headset with mic, Swivel-to-Mute Function, 50mm Drivers, PC Compatible, Black" data-sku="B0B8PGDMWK" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="11" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="48" class="badge best-seller">48% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1C2L54WPE-logitech-g335-wired-gaming-headset-with-flip-to-mute-microphone-3-5mm-audio-jack-memory-foam-earpads-lightweight-compatible-with-pc-playstation" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/632f189a2d1c3a482b0f9f28-logitech-g335-wired-gaming-headset-with.jpg"  alt="Logitech G335 Wired Gaming Headset, with Flip to Mute Microphone, 3.5mm Audio Jack, Memory Foam Earpads, Lightweight - Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1C2L54WPE-logitech-g335-wired-gaming-headset-with-flip-to-mute-microphone-3-5mm-audio-jack-memory-foam-earpads-lightweight-compatible-with-pc-playstation" >
+                        <h2 class="product-title">Logitech G335 Wired Gaming Headset, with Flip to Mute Microphone, 3.5mm Audio Jack, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 219                                    <del class="product-old-price">
+                                        419                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="219"data-base-price="60" data-name="Logitech G335 Wired Gaming Headset, with Flip to Mute Microphone, 3.5mm Audio Jack, Memory Foam Earpads, Lightweight - Black" data-sku="B08KKBSDTY" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="12" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="40" class="badge best-seller">40% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/4LPQNP78K-gaming-headset-ps4-headset-7-1-surround-sound-headset-with-noise-canceling-flexible-mic-with-rgb-led-light-memory-earmuffs-for-ps5-ps4-xbox-one" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633d7ce8c32cfe3658410032-gaming-headset-ps4-headset-xbox-headset.jpg"  alt="Ozeino Gaming Headset for PC, Ps4, Ps5, Xbox Headset with 7.1 Surround Sound Gaming Headphones with Noise Canceling Mic, LED Light Over Ear Headphones for Switch, Xbox Series X/S, Laptop, Mobile White"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/4LPQNP78K-gaming-headset-ps4-headset-7-1-surround-sound-headset-with-noise-canceling-flexible-mic-with-rgb-led-light-memory-earmuffs-for-ps5-ps4-xbox-one" >
+                        <h2 class="product-title">Ozeino Gaming Headset for PC, Ps4, Ps5, Xbox Headset with 7.1 Surround Sound Gaming ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">5K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 91                                    <del class="product-old-price">
+                                        152                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="91"data-base-price="24.93" data-name="Ozeino Gaming Headset for PC, Ps4, Ps5, Xbox Headset with 7.1 Surround Sound Gaming Headphones with Noise Canceling Mic, LED Light Over Ear Headphones for Switch, Xbox Series X/S, Laptop, Mobile White" data-sku="B09TB15CTL" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="13" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="42" class="badge best-seller">42% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/EXS5XIJDG-ozeino-wireless-gaming-headset-for-ps5-ps4-pc-ultra-stable-low-latency-gaming-headphones-with-flip-microphone-30-hr-battery-gamer-headset-for" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/64a57906c6f2a63c2a42e5df-ozeino-wireless-gaming-headset-for-pc.jpg"  alt="Ozeino 2.4GHz Wireless Gaming Headset for PC, Ps5, Ps4 - Lossless Audio USB &amp;amp; Type-C Ultra Stable Gaming Headphones with Flip Microphone, 40-Hr Battery Gamer Headset for Switch, Laptop, Mobile, Mac"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/EXS5XIJDG-ozeino-wireless-gaming-headset-for-ps5-ps4-pc-ultra-stable-low-latency-gaming-headphones-with-flip-microphone-30-hr-battery-gamer-headset-for" >
+                        <h2 class="product-title">Ozeino 2.4GHz Wireless Gaming Headset for PC, Ps5, Ps4 - Lossless Audio USB &amp; ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">8K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 139                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="139"data-base-price="38.08" data-name="Ozeino 2.4GHz Wireless Gaming Headset for PC, Ps5, Ps4 - Lossless Audio USB &amp; Type-C Ultra Stable Gaming Headphones with Flip Microphone, 40-Hr Battery Gamer Headset for Switch, Laptop, Mobile, Mac" data-sku="B0C4F9JGTJ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="14" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="39" class="badge best-seller">39% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/53OX6AWQ2-logitech-g735-wireless-gaming-headset-customizable-lightsync-rgb-lighting-lightspeed-bluetooth-3-5-mm-aux-compatible-with-pc-mobile-devices" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633c29709f0b003882105644-logitech-g-g735-wireless-gaming-headset.jpg"  alt="Logitech G735 Wireless Gaming Headset, Customizable LIGHTSYNC RGB Lighting, Bluetooth, 3.5 MM Aux Compatible with PC, Mobile Devices, Detachable Mic - White Mist"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/53OX6AWQ2-logitech-g735-wireless-gaming-headset-customizable-lightsync-rgb-lighting-lightspeed-bluetooth-3-5-mm-aux-compatible-with-pc-mobile-devices" >
+                        <h2 class="product-title">Logitech G735 Wireless Gaming Headset, Customizable LIGHTSYNC RGB Lighting, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 80%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">200+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 714                                    <del class="product-old-price">
+                                        1176                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="714"data-base-price="195.62" data-name="Logitech G735 Wireless Gaming Headset, Customizable LIGHTSYNC RGB Lighting, Bluetooth, 3.5 MM Aux Compatible with PC, Mobile Devices, Detachable Mic - White Mist" data-sku="B08VFCH2HS" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="15" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="37" class="badge best-seller">37% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BRJLTLY-logitech-g733-lightspeed-wireless-gaming-headset-suspension-headband-lightsync-rgb-blue-vo-ce-mic-pro-g-audio-white-gaming-headset-wireless" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633de9ea57a3654bc9680892-logitech-g733-lightspeed-wireless-gaming.jpg"  alt="Logitech G733 Lightspeed Wireless Gaming Headset, Suspension Headband, Lightsync RGB, Blue VO!CE Mic, PRO-G Audio &ndash; White, Gaming Headset Wireless, PC, PS5, PS4, Switch Compatible"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/BRJLTLY-logitech-g733-lightspeed-wireless-gaming-headset-suspension-headband-lightsync-rgb-blue-vo-ce-mic-pro-g-audio-white-gaming-headset-wireless" >
+                        <h2 class="product-title">Logitech G733 Lightspeed Wireless Gaming Headset, Suspension Headband, Lightsync ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 464                                    <del class="product-old-price">
+                                        731                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="464"data-base-price="127.12" data-name="Logitech G733 Lightspeed Wireless Gaming Headset, Suspension Headband, Lightsync RGB, Blue VO!CE Mic, PRO-G Audio – White, Gaming Headset Wireless, PC, PS5, PS4, Switch Compatible" data-sku="B08141GQQG" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="16" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2DR3V1W-jbl-quantum-100-wired-over-ear-gaming-headphones-black" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66950f261dadcb723d673bc0-quantum-100-wired-over-ear-gaming.jpg"  alt="JBL Quantum 100 - Wired Over-Ear Gaming Headphones - Black, Large"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/2DR3V1W-jbl-quantum-100-wired-over-ear-gaming-headphones-black" >
+                        <h2 class="product-title">JBL Quantum 100 - Wired Over-Ear Gaming Headphones - Black, Large</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 219
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="219"data-base-price="60" data-name="JBL Quantum 100 - Wired Over-Ear Gaming Headphones - Black, Large" data-sku="B084CWCJTW" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="17" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="45" class="badge best-seller">45% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/IDZOHYDWA-k2-pro-wireless-gaming-headset-immersive-1-96-driver-sound-advanced-noise-cancelling-mic-epic-100h-playtime-seamless-pc-ps5-xbox" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67d4966975cc2e445227790e-acer-ps5-headset-non-stop-100h-battery.jpg"  alt="acer Wireless Gaming Headset, PS5 Headset with 2.4GHz for Ps5, Ps4, PC, Switch, Bluetooth 5.3 + 100Hrs Gaming Headphones with Noise Canceling Mic for Laptop, Mobile, Mac, 50mm Drivers (Red)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/IDZOHYDWA-k2-pro-wireless-gaming-headset-immersive-1-96-driver-sound-advanced-noise-cancelling-mic-epic-100h-playtime-seamless-pc-ps5-xbox" >
+                        <h2 class="product-title">acer Wireless Gaming Headset, PS5 Headset with 2.4GHz for Ps5, Ps4, PC, Switch, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 133                                    <del class="product-old-price">
+                                        241                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="133"data-base-price="36.44" data-name="acer Wireless Gaming Headset, PS5 Headset with 2.4GHz for Ps5, Ps4, PC, Switch, Bluetooth 5.3 + 100Hrs Gaming Headphones with Noise Canceling Mic for Laptop, Mobile, Mac, 50mm Drivers (Red)" data-sku="B0CLYH2DRN" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                                    <div class="row product-video-section">
+                                <div class="col-lg-6 col-md-8 col-sm-6 col-12 slider-banner-image p-0" itemprop="video" itemscope itemtype="https://schema.org/VideoObject">
+                                    <a class="d-flex" data-type="video" href="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/22ceff3b-fe05-4321-99c1-a8f58b60eddc.mp4/productVideoOptimized.mp4">
+                                        <video
+                                            class="product-list-video"
+                                            controls
+                                            muted
+                                            loop
+                                            preload="metadata"
+                                            poster="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/22ceff3b-fe05-4321-99c1-a8f58b60eddc.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG" onclick="togglePlayPause(event)">
+                                            <source src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/22ceff3b-fe05-4321-99c1-a8f58b60eddc.mp4/productVideoOptimized.mp4" type="video/mp4" alt="second Video">
+                                        </video>
+                                    </a>
+                                </div>
+
+                                                                    <div class="col-lg-6 col-md-4 col-sm-6 col-12 video-product-detail p-0 mb-sm-0 mb-2">
+                                        <div class="video-product">
+                                            <div class="row align-items-center w-100">
+                                                <div class="col-12 p-0">
+                                                    <div class="row justify-content-center">
+                                                        <div class="col-lg-5 col-md-6 col-sm-4 col-3 video-product-img">
+                                                            <a href="https://www.ubuy.qa/en/product/QQI5S3UJ6-fachixy-wireless-gaming-headset-for-ps5-ps4-pc-gaming-headphones-with-lossless-audio-50hrs-battery-life-gamer-headset-with-microphone-for">
+                                                                <img src="https://m.media-amazon.com/images/I/71nSi2IcBML._AC_US218_.jpg" alt="Fachixy FC-100 Wireless Gaming Headset for PS5, PS4, Switch - Gaming headphones with Lossless Audio &amp;amp; 50Hrs Battery Life - Gamer Headset with Microphone for Mac, Laptop, Mobile " style="max-width: 100%;">
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-lg-7 col-md-12 col-sm-8 col-9">
+                                                            
+                                                                <div class="video-card-badges badge best-seller">
+                                                                    <span class="discount-badge">40% OFF</span>
+                                                                </div>
+                                                                                                                        <div class="d-flex justify-content-between align-items-center">
+                                                                <div class="video-store-flag d-flex align-items-center mt-sm-3 mt-1 mb-lg-3 mb-1">
+                                                                    <img src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="store-img" alt="US Store"  height='15' width='25' >
+                                                                    <p class="video-store-title m-0 ml-2">US Store</p>
+                                                                </div>
+                                                                <a href="https://www.ubuy.qa/en/brand/">
+                                                                    <div class="brand_name"><span></span></div>
+                                                                </a>
+                                                            </div>
+                                                            <a href="https://www.ubuy.qa/en/product/QQI5S3UJ6-fachixy-wireless-gaming-headset-for-ps5-ps4-pc-gaming-headphones-with-lossless-audio-50hrs-battery-life-gamer-headset-with-microphone-for">
+                                                                <h2 class="video-product_heading mb-sm-2 mb-1">Fachixy FC-100 Wireless Gaming Headset for PS5, PS4, Switch - Gaming headphones with Lossless Audio &amp; 50Hrs Battery Life - Gamer Headset with Microphone for Mac, Laptop, Mobile </h2>
+                                                            </a>
+                                                            <div class="rating-sec">
+    <div class="rating mr-2">4.5</div>
+    <div class="star-rating">
+        <div class="d-flex align-items-center fill" style="width: 90%; overflow:hidden;">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half"></i>
+        </div>
+        <div class="d-flex align-items-center">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+    </div>
+    <div class="reviews"></div>
+</div>
+                                                                                                                            <div class="ub_purchase-count">
+                                                                    <p class="m-0">1K+ bought</p>
+                                                                </div>
+                                                                                                                        <p class="mb-0 video-product_price">
+                                                                QAR 163                                                                                                                                    <span class="original-price"><del class="product-old-price" style="font-size:80%">273                                                                        </del></span>
+
+                                                                                                                            </p>
+                                                                                                                    </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                    
+<script type="text/javascript">
+    var showing_str = '';
+
+    if (showing_str != '') {
+        jQuery(".category-search h1").removeClass('d-none');
+        jQuery(".page-title.usstore").addClass('has-instead');
+        jQuery(".category-search h1 span").html('Results for - ' + showing_str);
+        /*jQuery("title").html('');
+         jQuery("li.breadcrumb-item.active").html('');*/
+        jQuery("#search-instead").removeClass("d-none");
+        jQuery("#search-instead").parent().addClass("search-inseted-show");
+        jQuery("#a-search-instead").html('over ear gaming headset');
+        jQuery("#a-search-instead").attr("href", 'https://www.ubuy.qa/en/search?ref_p=ser_tp&q=over ear gaming headset&dc=1');
+    }
+</script>
+    <script type="text/javascript">
+        if (typeof search_items_id_call !== "undefined") {
+            search_items_id_call('["R29E44T12","6KUH8A","QE48GOP1G","QD2QYQAA8","1XA781K","1ORJS0RBA","3EIBZC","1O71VZHVS","7C2RING8W","1C2L54WPE","4LPQNP78K","EXS5XIJDG","53OX6AWQ2","BRJLTLY","2DR3V1W","IDZOHYDWA"]');
+        }
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery('.product-list-video').each(function() {
+                var video = jQuery(this);
+                video.prop('muted', true);
+                video.get(0).play().catch(function(error) {
+                    console.error('Autoplay failed for one of the videos:', error);
+                });
+            });
+        });
+    </script>
+<script>var productListPagination="<a id=\"faq-search-mobile-link\" class=\"faq-search-mobile-link\" href=\"javascript:void(0);\"><i class=\"far fa-question-circle\"><\/i>General Questions<\/a>\n    <div class=\"store-filter clearfix w-100\">\n        <nav aria-label=\"Page navigation example\">\n\n            <ul class=\"pagination justify-content-center mt-4 mb-4\">\n                                    <li class=\"active page-item\" title=\"1\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"1\" data-toggle='' data-pageno=\"1\">1<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"2\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"2\" data-toggle='page-usstore' data-pageno=\"2\">2<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"3\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"3\" data-toggle='page-usstore' data-pageno=\"3\">3<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"4\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"4\" data-toggle='page-usstore' data-pageno=\"4\">4<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"5\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"5\" data-toggle='page-usstore' data-pageno=\"5\">5<\/a>\n                    <\/li>\n                                        <li title=\"Next\" class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"Next Page\" data-toggle=\"page-usstore\" data-pageno=\"2\"><em class=\"fa fa-angle-right\"><\/em><\/a>\n                    <\/li>\n                            <\/ul>\n        <\/nav>\n    <\/div>\n    <script>\n    var total_products = '3,000';\n    var pagination_total_page = '20';\n    pagination_total_page = parseInt(pagination_total_page);\n    if (pagination_total_page > 0) {\n        var pagination_current_page = '1';\n        var pagination_item_start = 48 * (pagination_current_page - 1) + 1;\n        var pagination_item_end = 48 * (pagination_current_page);\n        \/\/pagination_total_page = pagination_total_page * 48;\n        jQuery(\"#catgory-pagination-text\").removeClass(\"d-none\");\n        var pagination_text = '<a href=\"javascript:void(0)\"><span>' + pagination_item_start + '-' + pagination_item_end + '<\/span> of <span>' + total_products + ' Products<\/span><\/a>';\n        jQuery(\"#catgory-pagination-text\").html(pagination_text);\n    } else {\n        jQuery(\"#catgory-pagination-text\").addClass(\"d-none\");\n    }\n\n    var faqlink = jQuery(\".faq-search-mobile-link\");\n    var faqaccordian = jQuery(\"#search-faq-accordion\");\n    if (faqlink.length > 0) {\n        faqlink.click(function () {\n            jQuery(\".search-filter-accordion-container\").addClass(\"mobile-layout\");\n            jQuery(\".faq-overlay\").fadeIn();\n            jQuery(\".search-filter-accordion-container.mobile-layout\").fadeIn();\n            jQuery(\"body\").addClass(\"noscroll\");\n        });\n    }\n    if (faqaccordian.length <= 0) {\n        jQuery(\"#faq-search-mobile-link\").hide();\n    }\n<\/script>"</script>

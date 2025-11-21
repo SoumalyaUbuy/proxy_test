@@ -1,0 +1,16 @@
+Keyword: over ear gaming headset
+Request URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoib3ZlciBlYXIgZ2FtaW5nIGhlYWRzZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYjNabGNtVmhjbWRoYldsdVoyaGxZV1J6WlhReWZHRXhZekkwTWpSa00yRmlOelF6TkRKbE5EUmpaRFkwWlRkbE56YzJaREkxWWpoaU1tUmpORE0yWkdVd01tSmlZak0yTlRNMU1qWTRNVGd3T1dZMU1XVjhaRE0xTURZd1ltRmxaV0poTldVNE1UTXhZV1k0TmpNME5UZ3pNREJrWWpnNU4ySTRZVFk1TkdFNU5XTmhNR1k1WW1FeU56VmhZekkyTnpjMk9EVmtZdz09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+Wait Time (ms): 0
+Response Time (ms): 0
+Product Count: 0
+
+----- RAW RESPONSE BODY -----
+ERROR fetching body via JS: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=142.0.7444.59)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '5.15.0-139-generic', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [22521772602e76031bd52038dbeae03e, executeScript {script=return fetch(arguments[0]).then(r => r.text()).catch(e => 'ERROR fetch JS: ' + e.toString());, args=[https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoib3ZlciBlYXIgZ2FtaW5nIGhlYWRzZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYjNabGNtVmhjbWRoYldsdVoyaGxZV1J6WlhReWZHRXhZekkwTWpSa00yRmlOelF6TkRKbE5EUmpaRFkwWlRkbE56YzJaREkxWWpoaU1tUmpORE0yWkdVd01tSmlZak0yTlRNMU1qWTRNVGd3T1dZMU1XVjhaRE0xTURZd1ltRmxaV0poTldVNE1UTXhZV1k0TmpNME5UZ3pNREJrWWpnNU4ySTRZVFk1TkdFNU5XTmhNR1k1WW1FeU56VmhZekkyTnpjMk9EVmtZdz09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:42139}, goog:processID: 13709, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:42139/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 22521772602e76031bd52038dbeae03e

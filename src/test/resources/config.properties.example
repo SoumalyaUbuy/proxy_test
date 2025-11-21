@@ -1,0 +1,15 @@
+execution_env=local
+appURL2=https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=
+search_product_threshold_ms=6000
+detail_product_threshold_ms=7000
+slack.alert.enabled=true
+slack.webhook.url=PUT_FROM_ENV
+email.alert.enabled=true
+email.host=PUT_FROM_ENV
+email.port=PUT_FROM_ENV
+email.username=PUT_FROM_ENV
+email.password=PUT_FROM_ENV
+email.from=PUT_FROM_ENV
+email.to=PUT_FROM_ENV
+email.ssl=true
+
