@@ -14,7 +14,7 @@
     <test name="Search Product Tests">
         <classes>
             <class name="testCases.TC_SearchProductCDP"/>
-<!--            <class name="testCases.TC_SiteSlownessCheck"/>-->
+            <class name="testCases.TC_SiteSlownessCheck"/>
         </classes>
     </test>
 

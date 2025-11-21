@@ -1,0 +1,997 @@
+Keyword: gaming console controller
+Request URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiZ2FtaW5nIGNvbnNvbGUgY29udHJvbGxlciIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJaMkZ0YVc1blkyOXVjMjlzWldOdmJuUnliMnhzWlhJeWZERmxOV1ZpWm1NeFpERTNNek5oWkRFeE4yRmpOV1F5TldRMFlUbG1PRE13TnpBek5XVmhORFU0TVRKbU5ETXpaVEZrWVRreU1qUTNNVGs0TW1Nd05tSjhZekJoTTJVNE5UQXpZemsyTVdObU16Z3daakkyT1RFNVkyVmhNakpsWXpNM1pURmtOemczWVRoa01HUmhNamt3WXpsbE5UVTBaRGMzTkRaa01tVXdOZz09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+Wait Time (ms): 0
+Response Time (ms): 4138
+Product Count: 32
+
+----- RAW RESPONSE BODY -----
+<input type="hidden" id="all_brands" value='W3sibmFtZSI6IlBsYXlTdGF0aW9uIiwidmFsdWUiOiJQbGF5U3RhdGlvbiJ9LHsibmFtZSI6Ilhib3giLCJ2YWx1ZSI6Ilhib3gifSx7Im5hbWUiOiJOaW50ZW5kbyIsInZhbHVlIjoiTmludGVuZG8ifSx7Im5hbWUiOiI4Qml0ZG8iLCJ2YWx1ZSI6IjhCaXRkbyJ9LHsibmFtZSI6IkxvZ2l0ZWNoIEciLCJ2YWx1ZSI6IkxvZ2l0ZWNoIEcifSx7Im5hbWUiOiJQb3dlckEiLCJ2YWx1ZSI6IlBvd2VyQSJ9LHsibmFtZSI6IlJhemVyIiwidmFsdWUiOiJSYXplciJ9LHsibmFtZSI6IlBEUCIsInZhbHVlIjoiUERQIn0seyJuYW1lIjoiVGhydXN0bWFzdGVyIiwidmFsdWUiOiJUaHJ1c3RtYXN0ZXIifV0=' />
+<input type="hidden" id="all_categories" value='W10=' />
+<input type="hidden" id="all_skus" value='W10=' />
+        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="2" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="36" class="badge best-seller">36% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q6UMJRG4Q-xbox-wireless-gaming-controller-2025-carbon-black-play-on-xbox-windows-android-ios-firetv-sticks-smart-tvs-vr-headsets" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/681fea1a72d7fc6d357e7917-xbox-wireless-gaming-controller-2025.jpg"  alt="Xbox Wireless Gaming Controller (2025) &ndash; Carbon Black &ndash; Play on Xbox, Windows, Android, iOS, FireTV Sticks, Smart TVs, VR Headsets"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q6UMJRG4Q-xbox-wireless-gaming-controller-2025-carbon-black-play-on-xbox-windows-android-ios-firetv-sticks-smart-tvs-vr-headsets" >
+                        <h2 class="product-title">Xbox Wireless Gaming Controller (2025) – Carbon Black – Play on Xbox, Windows, And ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">20K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197                                    <del class="product-old-price">
+                                        308                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="Xbox Wireless Gaming Controller (2025) – Carbon Black – Play on Xbox, Windows, Android, iOS, FireTV Sticks, Smart TVs, VR Headsets" data-sku="B0F1HX3WXX" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="3" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="35" class="badge best-seller">35% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1Y0SVA2-logitech-gamepad-f310-blue" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/633bf6940fdd520bea273f92-logitech-f310-wired-gamepad-controller.jpg"  alt="Logitech G F310 Wired Gamepad Controller Console Like Layout 4 Switch D-Pad PC - Blue/Black"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/1Y0SVA2-logitech-gamepad-f310-blue" >
+                        <h2 class="product-title">Logitech G F310 Wired Gamepad Controller Console Like Layout 4 Switch D-Pad PC - ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 85                                    <del class="product-old-price">
+                                        130                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="85"data-base-price="23.29" data-name="Logitech G F310 Wired Gamepad Controller Console Like Layout 4 Switch D-Pad PC - Blue/Black" data-sku="B003VAHYQY" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="4" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="24" class="badge best-seller">24% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FOB1SEEH4-playstation-dualsense-wireless-controller-volcanic-red" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68bc02df7b4d0fcd3408c94e-playstation-dualsense-wireless.jpg"  alt="PlayStation DualSense Wireless Controller - Volcanic Red"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FOB1SEEH4-playstation-dualsense-wireless-controller-volcanic-red" >
+                        <h2 class="product-title">PlayStation DualSense Wireless Controller - Volcanic Red</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.7</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 94%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">3K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 286                                    <del class="product-old-price">
+                                        375                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="286"data-base-price="78.36" data-name="PlayStation DualSense Wireless Controller - Volcanic Red" data-sku="B0CJT9WCRD" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="5" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="9" class="badge best-seller">9% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QCHZLCJ9Q-abxylute-c5p-wireless-gaming-controller-for-pc-switch-ios-android-ps3-ps4-steam-mac-2-4-ghz-hall-effect-stick-trigger-remappable-back-buttons" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/689caba638d7efde91018076-ubuy-online-shopping.jpg"  alt="abxylute C5P Wireless Gaming Controller for PC/Switch/iOS/Android/PS3/PS4/Steam/MAC, 2.4 GHz Hall Effect Stick &amp;amp; Trigger Turbo-Remappable Back Buttons Rubberized Grip Console Layout Gamepad Vibration"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QCHZLCJ9Q-abxylute-c5p-wireless-gaming-controller-for-pc-switch-ios-android-ps3-ps4-steam-mac-2-4-ghz-hall-effect-stick-trigger-remappable-back-buttons" >
+                        <h2 class="product-title">abxylute C5P Wireless Gaming Controller for ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">100+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 139                                    <del class="product-old-price">
+                                        152                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="139"data-base-price="38.08" data-name="abxylute C5P Wireless Gaming Controller for PC/Switch/iOS/Android/PS3/PS4/Steam/MAC, 2.4 GHz Hall Effect Stick &amp; Trigger Turbo-Remappable Back Buttons Rubberized Grip Console Layout Gamepad Vibration" data-sku="B0F7XJS3MF" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="6" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="22" class="badge best-seller">22% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QP40DQJTA-aurora-generation-2-4g-wireless-bluetooth-controller-for-pc-android-switch-ios-steam-deck-with-linear-motors-rgb-hall-effect-joysticks-upgraded-pc" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68f105ce32934a51350c194e-acegamer-aurora-ii-2-4g-wireless.jpg"  alt="AceGamer Aurora II 2.4G Wireless Bluetooth Controller for PC/Android/Switch/iOS/Switch 2/Steam Deck with Rotary Motors, RGB Hall Effect Joysticks - Upgraded PC Gaming Controller and Back Buttons Lock"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QP40DQJTA-aurora-generation-2-4g-wireless-bluetooth-controller-for-pc-android-switch-ios-steam-deck-with-linear-motors-rgb-hall-effect-joysticks-upgraded-pc" >
+                        <h2 class="product-title">AceGamer Aurora II 2.4G Wireless Bluetooth Controller for ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.5</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 90%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 119                                    <del class="product-old-price">
+                                        152                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="119"data-base-price="32.6" data-name="AceGamer Aurora II 2.4G Wireless Bluetooth Controller for PC/Android/Switch/iOS/Switch 2/Steam Deck with Rotary Motors, RGB Hall Effect Joysticks - Upgraded PC Gaming Controller and Back Buttons Lock" data-sku="B0FJRTNTHQ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="7" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="23" class="badge best-seller">23% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/IQ22Q1WQW-easysmx-x15-pc-controller-enhanced-wireless-bluetooth-controller-with-hall-joysticks-hall-triggers-rgb-lighting-no-stick-drift-no-dead-zone" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/670baa01440cfe2afd246d06-easysmx-x15-pc-controller-enhanced.jpg"  alt="EasySMX X15 PC Controller - Enhanced Wireless Bluetooth Controller with Hall Joysticks/Hall Triggers/RGB Lighting - No Stick Drift, No Dead Zone - Work for Windows PC, Android, Steam and Switch"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/IQ22Q1WQW-easysmx-x15-pc-controller-enhanced-wireless-bluetooth-controller-with-hall-joysticks-hall-triggers-rgb-lighting-no-stick-drift-no-dead-zone" >
+                        <h2 class="product-title">EasySMX X15 PC Controller - Enhanced Wireless Bluetooth Controller with Hall ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 151                                    <del class="product-old-price">
+                                        197                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="151"data-base-price="41.37" data-name="EasySMX X15 PC Controller - Enhanced Wireless Bluetooth Controller with Hall Joysticks/Hall Triggers/RGB Lighting - No Stick Drift, No Dead Zone - Work for Windows PC, Android, Steam and Switch" data-sku="B0CSFW3465" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="8" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="21" class="badge best-seller">21% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/NGHP34LJY-echtpower-wireless-pc-gaming-controller-hall-effect-joystick-2-4g-wired-1000hz-polling-rate-800mah-battery-adjustable-turbo-vibration-for" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67ab6862fc441d2141321641-echtpower-wireless-pc-gaming-controller.jpg"  alt="ECHTPower Wireless PC Gaming Controller - Hall Effect Joystick, 2.4G &amp;amp; Wired 1000Hz Polling Rate, 800mAh Battery, Adjustable Turbo/Vibration - for PC/Switch/iOS/Android"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/NGHP34LJY-echtpower-wireless-pc-gaming-controller-hall-effect-joystick-2-4g-wired-1000hz-polling-rate-800mah-battery-adjustable-turbo-vibration-for" >
+                        <h2 class="product-title">ECHTPower Wireless PC Gaming Controller - Hall Effect Joystick, 2.4G &amp; Wired ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 120                                    <del class="product-old-price">
+                                        152                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="120"data-base-price="32.88" data-name="ECHTPower Wireless PC Gaming Controller - Hall Effect Joystick, 2.4G &amp; Wired 1000Hz Polling Rate, 800mAh Battery, Adjustable Turbo/Vibration - for PC/Switch/iOS/Android" data-sku="B0DMNWV89Q" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="9" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="8" class="badge best-seller">8% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FFPU87Z7E-switch-controller-led-star-wireless-pro-controller-for-switch-lite-oled-multi-platform-windows-pc-ios-android-controller-with-9-colors-cool-rgb" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68084b35e4234f4cca058db9-voyee-switch-controller-led-star.jpg"  alt="VOYEE Switch Controller, LED Star Wireless Pro Controllers Compatible with Switch/Lite/OLED, Multi-Platform Windows PC with 9 Colors Colorful RGB Lights/Programmable/Vibration/Turbo/Wakeup"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/FFPU87Z7E-switch-controller-led-star-wireless-pro-controller-for-switch-lite-oled-multi-platform-windows-pc-ios-android-controller-with-9-colors-cool-rgb" >
+                        <h2 class="product-title">VOYEE Switch Controller, LED Star Wireless Pro Controllers Compatible with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">3K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 108                                    <del class="product-old-price">
+                                        117                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="108"data-base-price="29.59" data-name="VOYEE Switch Controller, LED Star Wireless Pro Controllers Compatible with Switch/Lite/OLED, Multi-Platform Windows PC with 9 Colors Colorful RGB Lights/Programmable/Vibration/Turbo/Wakeup" data-sku="B0CCJMTZHJ" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+        <div class="store_promotion_banner_hr" testing = "postion_data"><a href='https://www.ubuy.qa/en/shop-import-products-from-germany' target='_blank'><img alt='Europe promotions' src='https://d2ati23fc66y9j.cloudfront.net/listing-page/store-promotions/europe/europe-strip.jpg.webp' class='img-fluid bnpl-list-vr' height='90' width='970'></a></div>        <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="10" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="14" class="badge best-seller">14% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/40JIOHNDY-powera-wired-controller-for-xbox-series-x-s-black-gamepad-wired-video-game-controller-gaming-controller-works-with-xbox-one-xbox-series-x" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66282bec193d291c2f7b8f72-powera-wired-controller-for-xbox-series.jpg"  alt="PowerA Wired Controller For Xbox Series X|S - Black, Gamepad, Video Game Controller Works with Xbox One"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/40JIOHNDY-powera-wired-controller-for-xbox-series-x-s-black-gamepad-wired-video-game-controller-gaming-controller-works-with-xbox-one-xbox-series-x" >
+                        <h2 class="product-title">PowerA Wired Controller For Xbox Series X|S - Black, Gamepad, Video Game Controller ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.2</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 84%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">6K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 139                                    <del class="product-old-price">
+                                        161                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="139"data-base-price="38.08" data-name="PowerA Wired Controller For Xbox Series X|S - Black, Gamepad, Video Game Controller Works with Xbox One" data-sku="B08F4444HM" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="11" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="36" class="badge best-seller">36% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q6UIB2JI4-xbox-wlc-m-white-fo-en-xc-fr-es-us-robot-white" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/67f0a4ac707c49152b0c3c7c-xbox-core-wireless-gaming-controller.jpg"  alt="Xbox Wireless Gaming Controller (2025) &ndash; Robot White &ndash; Play on Xbox, Windows, Android, iOS, FireTV Sticks, Smart TVs, VR Headsets"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/Q6UIB2JI4-xbox-wlc-m-white-fo-en-xc-fr-es-us-robot-white" >
+                        <h2 class="product-title">Xbox Wireless Gaming Controller (2025) – Robot White – Play on Xbox, Windows, And ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">7K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197                                    <del class="product-old-price">
+                                        308                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="Xbox Wireless Gaming Controller (2025) – Robot White – Play on Xbox, Windows, Android, iOS, FireTV Sticks, Smart TVs, VR Headsets" data-sku="B0F1HTGDTL" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="12" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="39" class="badge best-seller">39% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QKKHDOPFS-upgrade-retro-game-stick-pro-wireless-retro-gaming-console-with-20000-games-built-in-23-game-emulators-gaming-consoles-plug-and-play-video-games" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/68dd79523cc639d5c70a8743-2025-new-upgrade-retro-gaming-console.jpg"  alt="2025 NEW Upgrade Retro Gaming Console Pro, Vide Game Consoles with 4K HDMI, Built-in 20000+ Games &amp;amp; 23 Emulators, Plug and Play Video Gaming Consoles with Upgrade Dual 2.4G Wireless Controllers (64G)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/QKKHDOPFS-upgrade-retro-game-stick-pro-wireless-retro-gaming-console-with-20000-games-built-in-23-game-emulators-gaming-consoles-plug-and-play-video-games" >
+                        <h2 class="product-title">2025 NEW Upgrade Retro Gaming Console Pro, Vide Game Consoles with 4K HDMI, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.1</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 82%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 188                                    <del class="product-old-price">
+                                        308                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="188"data-base-price="51.51" data-name="2025 NEW Upgrade Retro Gaming Console Pro, Vide Game Consoles with 4K HDMI, Built-in 20000+ Games &amp; 23 Emulators, Plug and Play Video Gaming Consoles with Upgrade Dual 2.4G Wireless Controllers (64G)" data-sku="B0FFT4RD72" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="13" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="19" class="badge best-seller">19% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/J9D6NKZP2-no-drift-manbaone-interactive-screen-wireless-gaming-controller-for-pc-switch-ios-android-steam-deck-hall-effect-stick-trigger-rgb" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66d720a21e331c0a2f167bfb-manbaone-interactive-screen-wireless.jpg"  alt="ManbaOne Interactive Screen Wireless Gaming Controller for PC/Switch/Switch 2/iOS/Android,Hall Effect Stick &amp;amp; Trigger,RGB Lighting,Remappable Buttons,1800mAh with Charging Dock (Black)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/J9D6NKZP2-no-drift-manbaone-interactive-screen-wireless-gaming-controller-for-pc-switch-ios-android-steam-deck-hall-effect-stick-trigger-rgb" >
+                        <h2 class="product-title">ManbaOne Interactive Screen Wireless Gaming Controller for PC/Switch/Switch ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 268                                    <del class="product-old-price">
+                                        330                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="268"data-base-price="73.42" data-name="ManbaOne Interactive Screen Wireless Gaming Controller for PC/Switch/Switch 2/iOS/Android,Hall Effect Stick &amp; Trigger,RGB Lighting,Remappable Buttons,1800mAh with Charging Dock (Black)" data-sku="B0CY7YSW3R" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="14" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/86OQZ13DC-voyee-wireless-switch-controllers-programmable-switch-pro-controllers-for-switch-switch-lite-oled-pc-one-key-pairing-gamepad-with-9-color-rgb-leds" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6808976887dfafb50b0f0722-voyee-controller-wireless-pro.jpg"  alt="VOYEE Switch Controller Wireless, Pro Controllers Compatible with Switch/Lite/OLED/PC, One-Key Pairing Gamepad with 9-Color RGB LEDs 1000mAh Battery 6-Axis Motion Wake Up Function"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/86OQZ13DC-voyee-wireless-switch-controllers-programmable-switch-pro-controllers-for-switch-switch-lite-oled-pc-one-key-pairing-gamepad-with-9-color-rgb-leds" >
+                        <h2 class="product-title">VOYEE Switch Controller Wireless, Pro Controllers Compatible with ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.4</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 88%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">2K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 99
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="99"data-base-price="27.12" data-name="VOYEE Switch Controller Wireless, Pro Controllers Compatible with Switch/Lite/OLED/PC, One-Key Pairing Gamepad with 9-Color RGB LEDs 1000mAh Battery 6-Axis Motion Wake Up Function" data-sku="B0BNTK5C8B" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="15" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JTKLNPH0O-8bitdo-ultimate-2c-wireless-controller-for-windows-pc-and-android-with-1000hz-polling-rate-hall-effect-joysticks-and-hall-triggers-and-remappable" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/66c5e8e91caa96056108c637-8bitdo-ultimate-2c-wireless-controller.jpg"  alt="8BitDo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Triggers, and Remappable L4/R4 Bumpers (Peach)"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/JTKLNPH0O-8bitdo-ultimate-2c-wireless-controller-for-windows-pc-and-android-with-1000hz-polling-rate-hall-effect-joysticks-and-hall-triggers-and-remappable" >
+                        <h2 class="product-title">8BitDo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.5</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 90%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">1K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 152
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="152"data-base-price="41.64" data-name="8BitDo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Triggers, and Remappable L4/R4 Bumpers (Peach)" data-sku="B0D73398R9" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="16" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/T1U0VPK2E-fchozy-2025-new-upgraded-retro-game-console-nostalgia-gaming-stick-classic-video-games-with-4k-hdmi-20-000-games-and-23-emulators-upgraded-dual" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/6918592e5c0905dd330fbdf7-fchozy-2025-new-upgraded-retro-game.jpg"  alt="FCHOZY 2026 Upgraded Retro Gaming Console, Nostalgia Game Stick Pro, Classic Video Games with 4K HDMI, 20,000+ Games and 23 Emulators, Upgraded Dual 2.4G Wireless Controllers 64GB"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/T1U0VPK2E-fchozy-2025-new-upgraded-retro-game-console-nostalgia-gaming-stick-classic-video-games-with-4k-hdmi-20-000-games-and-23-emulators-upgraded-dual" >
+                        <h2 class="product-title">FCHOZY 2026 Upgraded Retro Gaming Console, Nostalgia Game Stick Pro, Classic Video ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.6</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 92%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">400+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 197
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="197"data-base-price="53.97" data-name="FCHOZY 2026 Upgraded Retro Gaming Console, Nostalgia Game Stick Pro, Classic Video Games with 4K HDMI, 20,000+ Games and 23 Emulators, Upgraded Dual 2.4G Wireless Controllers 64GB" data-sku="B0FKGL5893" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 product-inner-list usstore" testing="17" lang_code_testing="en">
+                        <div test="934" class="product-card new-product-ui">
+
+                <div class="badges"><span test="18" class="badge best-seller">18% OFF</span></div>                                <a class="img-detail goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/F4YHF9X36-gamesir-g7-se-wired-controller-for-pc-xbox-one-xbox-series-x-s-plug-and-play-gaming-gamepad-with-hall-joysticks-hall-trigger-3-5mm-audio-jack" >
+                    <figure class="product-image">
+                        <img class="lazy" src="https://d3ulwu8fab47va.cloudfront.net/skin/frontend/default/ubuycom/images/loading.gif" data-src="https://images-cdn.ubuy.qa/65c2585b9c632221a049a400-gamesir-g7-se.jpg"  alt="GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One &amp;amp; Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect Joysticks/Hall Trigger, 3.5mm Audio Jack"  height='100' width='100' >
+                    </figure>
+                </a>
+                <div class="product-detail w-100">
+                    <!-- <div class="deal-title-mob back-to-school-badge">Back To School</div> -->
+                    <div class="product-store d-flex align-items-center justify-content-between">
+                        <div class="d-flex">
+                                                            <img alt="US Store" title="US Store" src="https://d2ati23fc66y9j.cloudfront.net/ubuycom-v1/images/us-store.svg" class="mr-1"  height='18' width='20' >
+                                <span>US Store</span>
+                                                    </div>
+                        <div class="brand_name mr-5 mr-sm-0">
+                                                            <a class="goos-tag-product" rel="noopener" href="" >
+                                                                    </a>
+                                                    </div>
+                    </div>
+                    <a class="goos-tag-product" rel="noopener" href="https://www.ubuy.qa/en/product/F4YHF9X36-gamesir-g7-se-wired-controller-for-pc-xbox-one-xbox-series-x-s-plug-and-play-gaming-gamepad-with-hall-joysticks-hall-trigger-3-5mm-audio-jack" >
+                        <h2 class="product-title">GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One &amp; Windows 10/11, ...</h2>
+                    </a>
+
+                                            <div class="rating-sec">
+                            <div class="rating mr-2">4.3</div>
+                            <div class="star-rating">
+                                <div class="d-flex align-items-center fill" style="width: 86%; overflow:hidden;">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="reviews"></div>
+                        </div>
+                                            <div class="ub_purchase-count">
+                            <p class="m-0">6K+ bought</p>
+                        </div>
+                                        <div class="price-energy">
+                                                    <p class="product-price">
+                            QAR 179                                    <del class="product-old-price">
+                                        219                                    </del>
+                                    
+                            </p>
+                            
+                                                </div>
+                    <span style="display:none;" class="tag-product-data" data-seolist="Search Results" data-id="" data-brand="" data-price="179"data-base-price="49.04" data-name="GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One &amp; Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect Joysticks/Hall Trigger, 3.5mm Audio Jack" data-sku="B0C7GW9F88" data-product-type="simple" data-category="US-Store"></span>
+                    
+                                </div>
+                                </div>
+                                        </div>
+        
+<script type="text/javascript">
+    var showing_str = '';
+
+    if (showing_str != '') {
+        jQuery(".category-search h1").removeClass('d-none');
+        jQuery(".page-title.usstore").addClass('has-instead');
+        jQuery(".category-search h1 span").html('Results for - ' + showing_str);
+        /*jQuery("title").html('');
+         jQuery("li.breadcrumb-item.active").html('');*/
+        jQuery("#search-instead").removeClass("d-none");
+        jQuery("#search-instead").parent().addClass("search-inseted-show");
+        jQuery("#a-search-instead").html('gaming console controller');
+        jQuery("#a-search-instead").attr("href", 'https://www.ubuy.qa/en/search?ref_p=ser_tp&q=gaming console controller&dc=1');
+    }
+</script>
+    <script type="text/javascript">
+        if (typeof search_items_id_call !== "undefined") {
+            search_items_id_call('["Q6UMJRG4Q","1Y0SVA2","FOB1SEEH4","QCHZLCJ9Q","QP40DQJTA","IQ22Q1WQW","NGHP34LJY","FFPU87Z7E","40JIOHNDY","Q6UIB2JI4","QKKHDOPFS","J9D6NKZP2","86OQZ13DC","JTKLNPH0O","T1U0VPK2E","F4YHF9X36"]');
+        }
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery('.product-list-video').each(function() {
+                var video = jQuery(this);
+                video.prop('muted', true);
+                video.get(0).play().catch(function(error) {
+                    console.error('Autoplay failed for one of the videos:', error);
+                });
+            });
+        });
+    </script>
+<script>var productListPagination="<a id=\"faq-search-mobile-link\" class=\"faq-search-mobile-link\" href=\"javascript:void(0);\"><i class=\"far fa-question-circle\"><\/i>General Questions<\/a>\n    <div class=\"store-filter clearfix w-100\">\n        <nav aria-label=\"Page navigation example\">\n\n            <ul class=\"pagination justify-content-center mt-4 mb-4\">\n                                    <li class=\"active page-item\" title=\"1\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"1\" data-toggle='' data-pageno=\"1\">1<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"2\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"2\" data-toggle='page-usstore' data-pageno=\"2\">2<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"3\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"3\" data-toggle='page-usstore' data-pageno=\"3\">3<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"4\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"4\" data-toggle='page-usstore' data-pageno=\"4\">4<\/a>\n                    <\/li>\n                                        <li class=\" page-item\" title=\"5\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"5\" data-toggle='page-usstore' data-pageno=\"5\">5<\/a>\n                    <\/li>\n                                        <li title=\"Next\" class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0);\" aria-label=\"Next Page\" data-toggle=\"page-usstore\" data-pageno=\"2\"><em class=\"fa fa-angle-right\"><\/em><\/a>\n                    <\/li>\n                            <\/ul>\n        <\/nav>\n    <\/div>\n    <script>\n    var total_products = '50,000';\n    var pagination_total_page = '20';\n    pagination_total_page = parseInt(pagination_total_page);\n    if (pagination_total_page > 0) {\n        var pagination_current_page = '1';\n        var pagination_item_start = 48 * (pagination_current_page - 1) + 1;\n        var pagination_item_end = 48 * (pagination_current_page);\n        \/\/pagination_total_page = pagination_total_page * 48;\n        jQuery(\"#catgory-pagination-text\").removeClass(\"d-none\");\n        var pagination_text = '<a href=\"javascript:void(0)\"><span>' + pagination_item_start + '-' + pagination_item_end + '<\/span> of <span>' + total_products + ' Products<\/span><\/a>';\n        jQuery(\"#catgory-pagination-text\").html(pagination_text);\n    } else {\n        jQuery(\"#catgory-pagination-text\").addClass(\"d-none\");\n    }\n\n    var faqlink = jQuery(\".faq-search-mobile-link\");\n    var faqaccordian = jQuery(\"#search-faq-accordion\");\n    if (faqlink.length > 0) {\n        faqlink.click(function () {\n            jQuery(\".search-filter-accordion-container\").addClass(\"mobile-layout\");\n            jQuery(\".faq-overlay\").fadeIn();\n            jQuery(\".search-filter-accordion-container.mobile-layout\").fadeIn();\n            jQuery(\"body\").addClass(\"noscroll\");\n        });\n    }\n    if (faqaccordian.length <= 0) {\n        jQuery(\"#faq-search-mobile-link\").hide();\n    }\n<\/script>"</script>

@@ -212,6 +212,13 @@ public class CDPNetworkInterceptor {
         }
 
         if (requestIdRef.get() == null) {
+            // cleanup listeners/session before returning
+            try {
+                devTools.clearListeners();
+            } catch (Exception ignored) {}
+            try { devTools.close(); } catch (Exception ignored) {}
+            try { devTools.clearListeners(); } catch (Exception ignored) {}
+
             // Didn't detect matching request within timeout
             return new SearchProductResult("", waited, 0, null, new ArrayList<>());
         }
@@ -278,6 +285,13 @@ public class CDPNetworkInterceptor {
         // Extract product URLs (only meaningful if the body contains product links)
         // ---------------------------------------------------------------------
         List<String> urls = extractProductUrls(responseBody);
+
+        // cleanup listeners/session before returning
+        try {
+            devTools.clearListeners();
+        } catch (Exception ignored) {}
+        try { devTools.close(); } catch (Exception ignored) {}
+        try { devTools.clearListeners(); } catch (Exception ignored) {}
 
         return new SearchProductResult(
                 responseBody,
