@@ -293,7 +293,7 @@ public class TC_SearchProductCDP extends BaseClass {
                 "cordless electric drill",
                 "heavy duty wrench set",
                 "magnetic screwdriver sets",
-                "precision tool kit",
+                "precision tool kits",
                 "folding utility knife",
                 "stainless steel tape measure",
                 "wall mounted bike rack",
